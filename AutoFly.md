@@ -1,0 +1,16 @@
+### AutoFly
+
+- AutoFly follows SeedMapper exports or manually entered coordinates, automatically tuning flight height/speed and showing a crosshair status.
+- Able to adjust mid flight so you can get yourself unstuck if it failed to do it itself.
+- Able to somewhat path around blocks it crashes into either by moving around it or flying above it.
+- Auto lands and turns off flight when complete.
+- Optionally stop on discovery of portals or specific blocks or mobs.
+- Able to fly in a specified grid pattern with optional breadcrumb style pathing.
+- Optionally turns on Antisocial, AutoEat or AutoLeave whilst enabled and auto turns off when disabled.
+- Comes with custom commands:
+  - `.autofly <x> <y> <z> [height] [speed]` or `.autofly <x> <z> [height] [speed]` to AutoFly to a given waypoint (relative `~` values are supported as well as comma separated entries). Omitting Y causes it to simply land at the waypoint.
+  - `.autofly next`/`.autofly prev(ious)` cycles the SeedMapper export list, while `.autofly stop|off|disable` turns off AutoFly.
+
+---
+
+Parent: [[What's new in this fork?|Whats-new-in-this-fork]]
