@@ -105,6 +105,7 @@
     - [[NewerNewChunk Support & Chunk Breadcrumbs|NewerNewChunk-Support-and-Chunk-Breadcrumbs]]
   - [[MiningEvidence|MiningEvidence]]
   - [[SpectatorMonitor|SpectatorMonitor]]
+  - [[BedrockStash|BedrockStash]]
 - [[What's changed or improved in this fork?|Whats-changed-or-improved-in-this-fork]]
   - [[ChestESP|ChestESP]]
   - [[ItemESP (Expanded)|ItemESP-Expanded]]

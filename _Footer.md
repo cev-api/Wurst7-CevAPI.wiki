@@ -1,1 +1,1 @@
-Generated from the uploaded README/wiki source.
+Generated from the original README source. Features are listed by date they were added to the client.

@@ -8,10 +8,13 @@
 - Able to adjust packet rate throttle to avoid spam or detection.
 - Holding shift above bedrock will attempt to break blocks under you to find a cheaper (less damage) route. Will auto switch to pickaxe if available. 
 - Optionally holding shift above bedrock will make the bedrock layer transparent. If underneath it, looking up will make it transparent.
+- Able to find render escape routes that will cause you no damage
+  - Wireframe, tile, fill, chunk size and other options available
 - You are able to override safeguards in the settings
 - Tested on Fabric and Paper servers
 
-![Bedrock](https://i.imgur.com/4mEuHL8.png)
+![Bedrock](https://i.imgur.com/O86KrIl.png)
+![ESP](https://i.imgur.com/eiMro1m.png)
 
 ---
 
