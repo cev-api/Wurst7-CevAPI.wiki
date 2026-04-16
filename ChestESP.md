@@ -6,10 +6,14 @@
 - Added filters for chests and barrels to not highlight them if near spawners, trial chambers and villages (Excluding double chests and shulkers)
 - Added opacity settings
 - Added anti-ESP detection
-- Option to suppress single chests in favor of double
+- Option to suppress all chests in favor of:
+  - Double Chests
+  - Shulkers
+  - Ender Chests 
 - Optional alert for shulkerboxes in chat
 - Added render limit which helps reduce update overhead by throttling DB refresh and how it selects and updates targets.
   - Prioritises rendering by closest to user
+
 
 ---
 
