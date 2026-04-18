@@ -14,6 +14,7 @@
 - [[Wurst Addon API|Wurst-Addon-API]]
 - [[What's new in this fork?|Whats-new-in-this-fork]]
   - [[New GUI (AltGUI)|New-GUI-AltGUI]]
+  - [[New GUI (XPGUI)|XPGUI]]
   - [[MobSearch|MobSearch]]
   - [[BedESP|BedESP]]
   - [[SignESP|SignESP]]
