@@ -107,6 +107,8 @@
   - [[MiningEvidence|MiningEvidence]]
   - [[SpectatorMonitor|SpectatorMonitor]]
   - [[BedrockStash|BedrockStash]]
+  - [[Discord Rich Presence|Discord-Rich-Presence]]
+  - [[Friend/Donator Capes|Friend-and-Donator-Capes]]
 - [[What's changed or improved in this fork?|Whats-changed-or-improved-in-this-fork]]
   - [[ChestESP|ChestESP]]
   - [[ItemESP (Expanded)|ItemESP-Expanded]]

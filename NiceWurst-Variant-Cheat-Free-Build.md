@@ -16,5 +16,5 @@ Build without the flag to get the full CevAPI experience; build with the flag fo
 
 ---
 
-Parent: [[Wurst Client v7.53.1 (MC26.1.1) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
+Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
 Children: [[The NiceWurst profile:|The-NiceWurst-profile]] | [[NiceWurst In-Game Screenshot|NiceWurst-In-Game-Screenshot]]

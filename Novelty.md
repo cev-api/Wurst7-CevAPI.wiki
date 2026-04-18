@@ -58,4 +58,4 @@ I'm pleased to note that many of the features and improvements below are complet
 
 ---
 
-Parent: [[Wurst Client v7.53.1 (MC26.1.1) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]
+Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]

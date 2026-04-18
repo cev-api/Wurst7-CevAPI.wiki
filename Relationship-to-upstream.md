@@ -10,4 +10,4 @@ All credit for the original client goes to Wurst-Imperium and its contributors. 
 
 ---
 
-Parent: [[Wurst Client v7.53.1 (MC26.1.1) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]
+Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]

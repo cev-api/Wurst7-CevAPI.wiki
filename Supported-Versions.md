@@ -20,5 +20,5 @@ I make changes very often but I publish releases sparingly, so if you want the l
 
 ---
 
-Parent: [[Wurst Client v7.53.1 (MC26.1.1) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
+Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
 Children: [[Download|Download]] | [[Wurst7-CevAPI In-Game Screenshot|Wurst7-CevAPI-In-Game-Screenshot]]

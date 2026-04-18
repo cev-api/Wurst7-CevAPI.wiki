@@ -1,4 +1,4 @@
-# Wurst Client v7.53.1 (MC26.1.1) - Modified by CevAPI 
+# Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI 
 
 ![CevAPI Logo](https://i.imgur.com/4x8fvbp.jpeg)
 
@@ -19,4 +19,5 @@
 - [[Wurst Addon API|Wurst-Addon-API]]
 - [[What's new in this fork?|Whats-new-in-this-fork]]
 - [[What's changed or improved in this fork?|Whats-changed-or-improved-in-this-fork]]
+
 - [[License|License]]
