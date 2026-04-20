@@ -4,7 +4,7 @@
 - Able to adjust mid flight so you can get yourself unstuck if it failed to do it itself.
 - Able to somewhat path around blocks it crashes into either by moving around it or flying above it.
 - Auto lands and turns off flight when complete.
-- Optionally stop on discovery of portals or specific blocks or mobs.
+- Optionally stop on discovery of new or old chunks, portals or specific blocks or mobs.
 - Able to fly in a specified grid pattern with optional breadcrumb style pathing.
 - Optionally turns on Antisocial, AutoEat or AutoLeave whilst enabled and auto turns off when disabled.
 - Comes with custom commands:
