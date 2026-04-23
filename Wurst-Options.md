@@ -1,12 +1,19 @@
 ### Wurst Options
-- Added to home screen and put in the old spot of Alt Manager
-- Added reload settings button so you can modify the settings.json manually
-- Added open Wurst folder
-- `Location` controls where the Wurst Options button appears.
-- `Command Prefix` lets you cycle through common command prefixes.
-- `Discord Presence` contains the Rich Presence status, username, and server IP options.
-- `Custom Capes` lets you toggle the fork's online cape system.
-- `Connection Log Overlay` can be enabled here, and `Overlay Font Size` controls its text size.
+- Added to home screen in lieu of the Alt Manager.
+- Reworked from the old minimal 3-column options page into a full control center with grouped sections (`Core`, `Presence & Privacy`, `Tools & Recovery`, `Links`) and richer tooltips.
+- Added new toggles and controls not present in original Wurst Options, including:
+  - `Options Location`, `Hack Toggle Chat`, `Hide Enable Button`, `HideWurst`, `Command Prefix`, `Custom Capes`, `Force Allow Chats`
+  - Discord presence controls (`on/off`, status preset, show server IP, show username)
+  - Privacy controls (`Disable Telemetry`, `Disable Signatures`, `Unsafe Chat Toast`) plus `Connection Log` + `Connection Font`
+- Added recovery/utility actions directly in the menu:
+  - `Presets`, `Keybinds`, `Alt Manager`
+  - `Reconnect Last Server`, `Reconnect as Random Alt`, `Reconnect as Random Name`, random reconnect toggle
+  - `Advanced Packet Tools`, `Hack Debugger`, `Blocked Hacks Editor`
+  - `Panic Disable/Restore`, `Reload Wurst`, `Open Wurst Folder`
+- Added fork navigation links (CevAPI/NiceWurst GitHub, CevAPI Discord) while keeping core Wurst links and changelog access.
+
+![Wurst Options Menu Mixin](https://i.imgur.com/Rgp4Xjq.png)
+
 
 ---
 
