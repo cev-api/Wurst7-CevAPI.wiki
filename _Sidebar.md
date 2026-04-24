@@ -110,6 +110,7 @@
   - [[BedrockStash|BedrockStash]]
   - [[Discord Rich Presence|Discord-Rich-Presence]]
   - [[Friend/Donator Capes|Friend-and-Donator-Capes]]
+  - [[BedBreakAura|BedBreakAura]]
   - [[ShieldSwing|ShieldSwing]]
 - [[What's changed or improved in this fork?|Whats-changed-or-improved-in-this-fork]]
   - [[ChestESP|ChestESP]]
