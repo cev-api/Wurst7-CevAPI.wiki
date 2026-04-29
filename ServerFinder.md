@@ -7,7 +7,5 @@
 - Can change the server prefix
 - Results are shown in a live log and valid results are shown in another separate log
 - Results are color coded
-- In the multiplayer menu you can now SHIFT or CTRL click multiple servers and bulk delete them
-  - The original server cleaning tool remains as well
 
 ![Server](https://i.imgur.com/UnN835L.png)

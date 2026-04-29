@@ -359,9 +359,37 @@ Examples:
 - ```.xray off``` / ```.xray on```
 - Existing ```.xray add/remove/list/reset``` still works
 
+### Server Finder Improved
+- Old one removed entirely
+- Replaced with one capable of scanning based on subnet, IP range or ASN
+- Can filter by version or software (Eg. "1.21.11" or "Paper")
+- Can filter out whitelisted servers
+- Able to discover/determine which servers are offline-mode or not
+- Can change the server prefix
+- Results are shown in a live log and valid results are shown in another separate log
+- Results are color coded
+
+![Server](https://i.imgur.com/UnN835L.png)
+
+### Multiplayer Screen Improved
+
+- Can now multi select servers by SHIFT or CTRL clicking
+  - Use this to move them or bulk delete them
+  - Can drag servers (single or multiple) up and down the list
+- Can create up to 3 server panels
+  - Do this by clicking the + icon to create and - to remove
+     - Removed panels store and hide servers from view
+  - Can drag servers across each panel and name the panels
+- Can sort servers by name, version and player count
+- Can import and export a JSON list of your server collection
+  - Can support saving the panel locations, if panels are removed/renamed they will go into the main middle panel
+
+![3 Panel](https://i.imgur.com/AQkofr5.png)
+![2 Panel](https://i.imgur.com/DJPPuR2.png)
+
 ---
 
 ---
 
 Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
-Children: [[ChestESP|ChestESP]] | [[ItemESP (Expanded)|ItemESP-Expanded]] | [[List UI (Search, MobSearch, ItemESP, Xray etc) Improvements|List-UI-Search-MobSearch-ItemESP-Xray-etc-Improvements]] | [[ClickGUI Improvements|ClickGUI-Improvements]] | [[Search Improvements|Search-Improvements]] | [[X-Ray Improvements|X-Ray-Improvements]] | [[PlayerESP Improvements|PlayerESP-Improvements]] | [[TriggerBot Improvements|TriggerBot-Improvements]] | [[Nuker Improvements|Nuker-Improvements]] | [[AutoSteal Improvements|AutoSteal-Improvements]] | [[BaseFinder Improvements|BaseFinder-Improvements]] | [[MobESP Improvements|MobESP-Improvements]] | [[Portal ESP Improvement|Portal-ESP-Improvement]] | [[Flight Improvement|Flight-Improvement]] | [[Larger Scan Radius|Larger-Scan-Radius]] | [[Above Ground/ESP Y Limit (New ESP Option)|Above-GroundESP-Y-Limit-New-ESP-Option]] | [[Sticky Area (New ESP Option)|Sticky-Area-New-ESP-Option]] | [[TooManyHax Improved|TooManyHax-Improved]] | [[Panic Improved|Panic-Improved]] | [[Scaffold Walk Improved|Scaffold-Walk-Improved]] | [[AutoLibrarian Improved|AutoLibrarian-Improved]] | [[NoSlowDown Improved|NoSlowDown-Improved]] | [[TrueSight Improved|TrueSight-Improved]] | [[AutoSign Improved|AutoSign-Improved]] | [[AimAssist Improved|AimAssist-Improved]] | [[HealthTags Improved|HealthTags-Improved]] | [[HandNoClip Improved|HandNoClip-Improved]] | [[Keybind Manager Improved|Keybind-Manager-Improved]] | [[Alt Manager Improved|Alt-Manager-Improved]] | [[FreeCam Improved|FreeCam-Improved]] | [[AutoBuild Improved|AutoBuild-Improved]] | [[SpeedHack Improved|SpeedHack-Improved]] | [[MaceDMG Improved|MaceDMG-Improved]] | [[Jesus Improved|Jesus-Improved]] | [[Slider Override|Slider-Override]] | [[Wurst Options|Wurst-Options]] | [[Wurst Options Menu Mixin|Wurst-Options-Menu-Mixin]] | [[Connection Log Overlay|Connection-Log-Overlay]] | [[Unsafe Chat Toast|Unsafe-Chat-Toast]] | [[NoChatReports|NoChatReports]] | [[Removed Wurst Logo|Removed-Wurst-Logo]] | [[Replace Taco with Neco|Replace-Taco-with-Neco]] | [[Stability|Stability]] | [[Shader-Safe Mode|Shader-Safe-Mode]] | [[Performance Improvements|Performance-Improvements]] | [[Global ESP Render Modes|Global-ESP-Render-Modes]] | [[Global Toggle|Global-Toggle]] | [[Easier/Quicker ESP Commands|EasierQuicker-ESP-Commands]]
+Children: [[ChestESP|ChestESP]] | [[ItemESP (Expanded)|ItemESP-Expanded]] | [[List UI (Search, MobSearch, ItemESP, Xray etc) Improvements|List-UI-Search-MobSearch-ItemESP-Xray-etc-Improvements]] | [[ClickGUI Improvements|ClickGUI-Improvements]] | [[Search Improvements|Search-Improvements]] | [[X-Ray Improvements|X-Ray-Improvements]] | [[PlayerESP Improvements|PlayerESP-Improvements]] | [[TriggerBot Improvements|TriggerBot-Improvements]] | [[Nuker Improvements|Nuker-Improvements]] | [[AutoSteal Improvements|AutoSteal-Improvements]] | [[BaseFinder Improvements|BaseFinder-Improvements]] | [[MobESP Improvements|MobESP-Improvements]] | [[Portal ESP Improvement|Portal-ESP-Improvement]] | [[Flight Improvement|Flight-Improvement]] | [[Larger Scan Radius|Larger-Scan-Radius]] | [[Above Ground/ESP Y Limit (New ESP Option)|Above-GroundESP-Y-Limit-New-ESP-Option]] | [[Sticky Area (New ESP Option)|Sticky-Area-New-ESP-Option]] | [[TooManyHax Improved|TooManyHax-Improved]] | [[Panic Improved|Panic-Improved]] | [[Scaffold Walk Improved|Scaffold-Walk-Improved]] | [[AutoLibrarian Improved|AutoLibrarian-Improved]] | [[NoSlowDown Improved|NoSlowDown-Improved]] | [[TrueSight Improved|TrueSight-Improved]] | [[AutoSign Improved|AutoSign-Improved]] | [[AimAssist Improved|AimAssist-Improved]] | [[HealthTags Improved|HealthTags-Improved]] | [[HandNoClip Improved|HandNoClip-Improved]] | [[Keybind Manager Improved|Keybind-Manager-Improved]] | [[Alt Manager Improved|Alt-Manager-Improved]] | [[FreeCam Improved|FreeCam-Improved]] | [[AutoBuild Improved|AutoBuild-Improved]] | [[SpeedHack Improved|SpeedHack-Improved]] | [[MaceDMG Improved|MaceDMG-Improved]] | [[Jesus Improved|Jesus-Improved]] | [[Slider Override|Slider-Override]] | [[Wurst Options|Wurst-Options]] | [[Wurst Options Menu Mixin|Wurst-Options-Menu-Mixin]] | [[Connection Log Overlay|Connection-Log-Overlay]] | [[Unsafe Chat Toast|Unsafe-Chat-Toast]] | [[NoChatReports|NoChatReports]] | [[Removed Wurst Logo|Removed-Wurst-Logo]] | [[Replace Taco with Neco|Replace-Taco-with-Neco]] | [[Stability|Stability]] | [[Shader-Safe Mode|Shader-Safe-Mode]] | [[Performance Improvements|Performance-Improvements]] | [[Global ESP Render Modes|Global-ESP-Render-Modes]] | [[Global Toggle|Global-Toggle]] | [[Easier/Quicker ESP Commands|EasierQuicker-ESP-Commands]] | [[Server Finder Improved|ServerFinder]] | [[Multiplayer Screen Improved|MultiplayerScreen-Improved]]

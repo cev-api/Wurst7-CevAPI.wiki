@@ -161,4 +161,5 @@
   - [[Global Toggle|Global-Toggle]]
   - [[Easier/Quicker ESP Commands|EasierQuicker-ESP-Commands]]
   - [[Server Finder Improved|ServerFinder]]
+  - [[Multiplayer Screen Improved|MultiplayerScreen-Improved]]
 - [[License|License]]
