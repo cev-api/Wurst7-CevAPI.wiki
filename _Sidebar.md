@@ -160,4 +160,5 @@
   - [[Global ESP Render Modes|Global-ESP-Render-Modes]]
   - [[Global Toggle|Global-Toggle]]
   - [[Easier/Quicker ESP Commands|EasierQuicker-ESP-Commands]]
+  - [[Server Finder Improved|ServerFinder]]
 - [[License|License]]
