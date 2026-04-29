@@ -1,5 +1,7 @@
 ## NiceWurst Variant (Cheat-Free Build)
 
+![Nice](https://i.imgur.com/Yd5er9y.png)
+
 This fork now ships with [NiceWurst](https://github.com/cev-api/NiceWurst), a non-cheating configuration you can build from the same source by passing ```-Pnicewurst=1``` at build (or setting NICEWURST=1 as an env var). 
 
 ### The NiceWurst profile:
