@@ -1,6 +1,9 @@
 ### Mention
-- Plays a sound when your username or a nickname/derivative is detected in chat
-- Choose from any of the note blocks and adjust the volume
+- Plays a ping when your username, nickname, or common name variant appears in chat
+- Lets you choose any note block sound and adjust its volume
+- Can optionally color messages that mention you, including direct messages
+- Can optionally show a toast popup for mentions and direct messages, including the message text
+- Keeps [Chat Heads](https://modrinth.com/mod/chat-heads) icons intact in both colored messages and toast popups
 
 ---
 

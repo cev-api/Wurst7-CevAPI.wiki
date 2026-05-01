@@ -1,5 +1,6 @@
 ### ClientChatOverlay
 - Adds a separate chat overlay that captures non-player/client/mod outputs and keeps normal player chat in the bottom vanilla chat
+    - Optionally you can add another separation for just Wurst based messages
 - Optional transparancy, fade-out time, route to game console, Wurst only mode, max lines and X/Y offset
 - Can adjust its position by moving it with mouse when in inventory or container
 - Auto avoids vanilla chat messages if positioned above it
