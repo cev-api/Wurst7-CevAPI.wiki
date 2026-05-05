@@ -83,6 +83,8 @@
   - [[KickForensics|KickForensics]]
   - [[PacketFirewall|PacketFirewall]]
   - [[HideWurst|HideWurst]]
+  - [[RenderAdjust|RenderAdjust]]
+  - [[ViewModel|ViewModel]]
   - [[AutoFly|AutoFly]]
   - [[BundleDupe|BundleDupe]]
   - [[BookBot|BookBot]]

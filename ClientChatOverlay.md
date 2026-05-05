@@ -7,6 +7,8 @@
 - Is scrollable when chat is opened
 - Able to adjust font size of chat
 
+![Split](https://i.imgur.com/ul8BKcP.png)
+
 ---
 
 Parent: [[What's new in this fork?|Whats-new-in-this-fork]]
