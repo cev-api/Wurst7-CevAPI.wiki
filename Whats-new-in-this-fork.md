@@ -966,7 +966,17 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 
 ![Goofy](https://i.imgur.com/jOioCUQ.png)
 
-- Sends selected client-side alerts to a Discord webhook, including mentions, player-range entries, portals, damage, starvation, chunk detections, idle/stopped movement, and AutoFly stops.
+### WebhookAlerts
+- Sends selected client-side alerts to a Discord webhook, including:
+  - Mentions
+  - Player Enter Range
+  - Portal Detection
+  - Player Damage
+  - Player Starving
+  - New/Old Chunk Detection
+  - Player Stopped Moving
+  - Autofly Stopped
+  - Unexpected Disconnect
 - Supports mention aliases, NPC filtering, travel-distance throttling for chunk alerts, and optional chat feedback when webhook delivery fails.
 - Designed for automation players who are legitimately AFK or are running MC externally in a niche configuration and need game updates.
 
