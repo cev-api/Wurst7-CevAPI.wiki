@@ -688,6 +688,12 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 - Conforms to vanilla health status effects (poison, wither, frozen, absorption, hardcore, low health jittering).
 - Ignore NPCs and Armor Stands
 - Optionally can work through walls
+- Can now toggle an armor bar
+- Can now toggle a held items and potion effect status
+  - Will show a colored potion bottle representing the color of the other players status effect
+  - Will show the durability of main and offhand weapons as either a % or a bar
+
+![Fun](https://i.imgur.com/Pomns4Y.png)
 
 ![Hearts](https://i.imgur.com/FZ8Z0TK.png)
 
@@ -737,6 +743,8 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 - Auto avoids vanilla chat messages if positioned above it
 - Is scrollable when chat is opened
 - Able to adjust font size of chat
+- Can now split into 3 (Wurst, Server, Chat)
+- Can change the color of chat text
 
 ![Split](https://i.imgur.com/ul8BKcP.png)
 
@@ -762,8 +770,14 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 ![AI](https://i.imgur.com/3vblHDI.png)
 
 ### Mention
-- Plays a sound when your username or a nickname/derivative is detected in chat
-- Choose from any of the note blocks and adjust the volume
+- Plays a ping when your username, nickname, or common name variant appears in chat
+- Lets you choose any note block sound and adjust its volume
+- Can optionally color messages that mention you, including direct messages
+- Can optionally show a toast popup for mentions and direct messages, including the message text
+- Keeps [Chat Heads](https://modrinth.com/mod/chat-heads) icons intact in both colored messages and toast popups
+- Toast pop-ups on mention
+- Color highlight your name in chats
+- Pop-up and highlight for private messages
 
 ### Force Allow Chats
 - When on it forces Mojang account properties to follow:
@@ -984,9 +998,26 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 - Tracks players per server and builds a progressive dossier with join/leave history, deaths, kills, ping, gamemode, distance, health, absorption, armor, and held/equipped items.
 - Includes a dedicated UI, server-specific save data, and optional NPC filtering.
 
-![Opps](https://i.imgur.com/265k5Ag.png)
+![Stats](https://i.imgur.com/0fiFdEh.png)
+
+### NecoMode
+- All living entities become Neco-Arc
+- Adjustable settings to set what type of mob or if players are included or not
+
+![Before](https://i.imgur.com/rmM3Tuj.png)
+![After](https://i.imgur.com/npJpjZT.png)
+
+### RoofESP
+- Tracks blocks and items that are not supposed to be on the nether roof
+- Bonus detection of ladders up to nether roof
+- Same ESP and alert settings as ChestESP and other ESP hacks
+
+### HideModMenu
+- Lets you hide mods from ModMenu using keyword matching.
+- Accepts comma-separated keywords so you can filter multiple mod names in one setting.
+- Designed to pair with HideWurst: HideWurst hides Wurst itself, while HideModMenu extends that behavior to other selected mods.
 
 ---
 
 Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
-Children: [[New GUI (AltGUI)|New-GUI-AltGUI]] | [[New GUI (XPGUI)|XPGUI]] | [[MobSearch|MobSearch]] | [[BedESP|BedESP]] | [[SignESP|SignESP]] | [[WorkstationESP|WorkstationESP]] | [[RedstoneESP|RedstoneESP]] | [[TridentESP|TridentESP]] | [[LavaWaterESP|LavaWaterESP]] | [[Waypoints|Waypoints]] | [[Chest Search|Chest-Search]] | [[Breadcrumbs|Breadcrumbs]] | [[LogoutSpots|LogoutSpots]] | [[AutoDisenchant|AutoDisenchant]] | [[SignFramePassThrough|SignFramePassThrough]] | [[Location on Disconnect|Location-on-Disconnect]] | [[Antisocial|Antisocial]] | [[Anti-Fingerprint|Anti-Fingerprint]] | [[Cheat Detect|Cheat-Detect]] | [[SurfaceXRay|SurfaceXRay]] | [[AntiDrop|AntiDrop]] | [[EnchantmentHandler|EnchantmentHandler]] | [[SafeTP|SafeTP]] | [[AutoMace|AutoMace]] | [[WindChargeKey|WindChargeKey]] | [[XCarryHack|XCarryHack]] | [[BeaconExploit|BeaconExploit]] | [[TrialSpawnerESP|TrialSpawnerESP]] | [[QuickShulker|QuickShulker]] | [[AutoTrader|AutoTrader]] | [[AntiBlast|AntiBlast]] | [[ItemHandler|ItemHandler]] | [[TargetPlace|TargetPlace]] | [[OfflineSettings|OfflineSettings]] | [[CoordLogger|CoordLogger]] | [[SeedMapperHelper|SeedMapperHelper]] | [[LootSearch|LootSearch]] | [[SpearAssist|SpearAssist]] | [[Custom Command Prefixes|Custom-Command-Prefixes]] | [[Outreach|Outreach]] | [[PearlESP|PearlESP]] | [[Preset Manager|Preset-Manager]] | [[Anticheat Detector|Anticheat-Detector]] | [[Livestream Detector|Livestream-Detector]] | [[Packet Delay|Packet-Delay]] | [[Packet Rate (Limiter)|Packet-Rate-Limiter]] | [[AirWalk|AirWalk]] | [[AntiVoid|AntiVoid]] | [[ElytraFlight|ElytraFlight]] | [[WardenESP|WardenESP]] | [[MeasurementESP|MeasurementESP]] | [[ChorusFruit|ChorusFruit]] | [[UI-Utils|UI-Utils]] | [[Towny|Towny]] | [[InfiniteReach|InfiniteReach]] | [[BedrockEscape|BedrockEscape]] | [[SusNoMore|SusNoMore]] | [[SpawnRadius|SpawnRadius]] | [[Durability HUD|Durability-HUD]] | [[DamageDetect|DamageDetect]] | [[Teleport|Teleport]] | [[LootRunner|LootRunner]] | [[KickForensics|KickForensics]] | [[PacketFirewall|PacketFirewall]] | [[HideWurst|HideWurst]] | [[AutoFly|AutoFly]] | [[BundleDupe|BundleDupe]] | [[BookBot|BookBot]] | [[SilkOnly|SilkOnly]] | [[MobHealth|MobHealth]] | [[GameStats|GameStats]] | [[AdvancedPacketTool|AdvancedPacketTool]] | [[NewerNewChunks|NewerNewChunks]] | [[ClientChatOverlay|ClientChatOverlay]] | [[AutoChat|AutoChat]] | [[Mention|Mention]] | [[Force Allow Chats|Force-Allow-Chats]] | [[MusicAura|MusicAura]] | [[ElytraInfo|ElytraInfo]] | [[NoPlayerChat|NoPlayerChat]] | [[CommandScanner|CommandScanner]] | [[Performance Overlay (Per-Hack Profiler)|Performance-Overlay-Per-Hack-Profiler]] | [[PearlIntercept|PearlIntercept]] | [[PlayerSonar|PlayerSonar]] | [[TunnelHoleStairESP|TunnelHoleStairESP]] | [[Mapa (Minimap/ESP Combo)|Mapa-MinimapESP-Combo]] | [[MiningEvidence|MiningEvidence]] | [[SpectatorMonitor|SpectatorMonitor]] | [[BedrockStash|BedrockStash]] | [[Discord Rich Presence|Discord-Rich-Presence]] | [[Friend/Donator Capes|Friend-and-Donator-Capes]] | [[BedBreakAura|BedBreakAura]] | [[ShieldSwing|ShieldSwing]] | [[PlaceNBreak|PlaceNBreak]] | [[BarrierESP|BarrierESP]] | [[RenderAdjust|RenderAdjust]] | [[ViewModel|ViewModel]] | [[WebhookAlerts|WebhookAlerts]] | [[OppStats|OppStats]]
+Children: [[New GUI (AltGUI)|New-GUI-AltGUI]] | [[New GUI (XPGUI)|XPGUI]] | [[MobSearch|MobSearch]] | [[BedESP|BedESP]] | [[SignESP|SignESP]] | [[WorkstationESP|WorkstationESP]] | [[RedstoneESP|RedstoneESP]] | [[TridentESP|TridentESP]] | [[LavaWaterESP|LavaWaterESP]] | [[Waypoints|Waypoints]] | [[Chest Search|Chest-Search]] | [[Breadcrumbs|Breadcrumbs]] | [[LogoutSpots|LogoutSpots]] | [[AutoDisenchant|AutoDisenchant]] | [[SignFramePassThrough|SignFramePassThrough]] | [[Location on Disconnect|Location-on-Disconnect]] | [[Antisocial|Antisocial]] | [[Anti-Fingerprint|Anti-Fingerprint]] | [[Cheat Detect|Cheat-Detect]] | [[SurfaceXRay|SurfaceXRay]] | [[AntiDrop|AntiDrop]] | [[EnchantmentHandler|EnchantmentHandler]] | [[SafeTP|SafeTP]] | [[AutoMace|AutoMace]] | [[WindChargeKey|WindChargeKey]] | [[XCarryHack|XCarryHack]] | [[BeaconExploit|BeaconExploit]] | [[TrialSpawnerESP|TrialSpawnerESP]] | [[QuickShulker|QuickShulker]] | [[AutoTrader|AutoTrader]] | [[AntiBlast|AntiBlast]] | [[ItemHandler|ItemHandler]] | [[TargetPlace|TargetPlace]] | [[OfflineSettings|OfflineSettings]] | [[CoordLogger|CoordLogger]] | [[SeedMapperHelper|SeedMapperHelper]] | [[LootSearch|LootSearch]] | [[SpearAssist|SpearAssist]] | [[Custom Command Prefixes|Custom-Command-Prefixes]] | [[Outreach|Outreach]] | [[PearlESP|PearlESP]] | [[Preset Manager|Preset-Manager]] | [[Anticheat Detector|Anticheat-Detector]] | [[Livestream Detector|Livestream-Detector]] | [[Packet Delay|Packet-Delay]] | [[Packet Rate (Limiter)|Packet-Rate-Limiter]] | [[AirWalk|AirWalk]] | [[AntiVoid|AntiVoid]] | [[ElytraFlight|ElytraFlight]] | [[WardenESP|WardenESP]] | [[MeasurementESP|MeasurementESP]] | [[ChorusFruit|ChorusFruit]] | [[UI-Utils|UI-Utils]] | [[Towny|Towny]] | [[InfiniteReach|InfiniteReach]] | [[BedrockEscape|BedrockEscape]] | [[SusNoMore|SusNoMore]] | [[SpawnRadius|SpawnRadius]] | [[Durability HUD|Durability-HUD]] | [[DamageDetect|DamageDetect]] | [[Teleport|Teleport]] | [[LootRunner|LootRunner]] | [[KickForensics|KickForensics]] | [[PacketFirewall|PacketFirewall]] | [[HideWurst|HideWurst]] | [[AutoFly|AutoFly]] | [[BundleDupe|BundleDupe]] | [[BookBot|BookBot]] | [[SilkOnly|SilkOnly]] | [[MobHealth|MobHealth]] | [[GameStats|GameStats]] | [[AdvancedPacketTool|AdvancedPacketTool]] | [[NewerNewChunks|NewerNewChunks]] | [[ClientChatOverlay|ClientChatOverlay]] | [[AutoChat|AutoChat]] | [[Mention|Mention]] | [[Force Allow Chats|Force-Allow-Chats]] | [[MusicAura|MusicAura]] | [[ElytraInfo|ElytraInfo]] | [[NoPlayerChat|NoPlayerChat]] | [[CommandScanner|CommandScanner]] | [[Performance Overlay (Per-Hack Profiler)|Performance-Overlay-Per-Hack-Profiler]] | [[PearlIntercept|PearlIntercept]] | [[PlayerSonar|PlayerSonar]] | [[TunnelHoleStairESP|TunnelHoleStairESP]] | [[Mapa (Minimap/ESP Combo)|Mapa-MinimapESP-Combo]] | [[MiningEvidence|MiningEvidence]] | [[SpectatorMonitor|SpectatorMonitor]] | [[BedrockStash|BedrockStash]] | [[Discord Rich Presence|Discord-Rich-Presence]] | [[Friend/Donator Capes|Friend-and-Donator-Capes]] | [[BedBreakAura|BedBreakAura]] | [[ShieldSwing|ShieldSwing]] | [[PlaceNBreak|PlaceNBreak]] | [[BarrierESP|BarrierESP]] | [[RenderAdjust|RenderAdjust]] | [[ViewModel|ViewModel]] | [[WebhookAlerts|WebhookAlerts]] | [[OppStats|OppStats]] | [[NecoMode|NecoMode]] | [[RoofESP|RoofESP]] | [[HideModMenu|HideModMenu]]

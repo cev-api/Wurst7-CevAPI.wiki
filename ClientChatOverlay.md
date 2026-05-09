@@ -6,6 +6,9 @@
 - Auto avoids vanilla chat messages if positioned above it
 - Is scrollable when chat is opened
 - Able to adjust font size of chat
+- Can now split into 3 (Wurst, Server, Chat)
+- Can change the color of chat text
+
 
 ![Split](https://i.imgur.com/ul8BKcP.png)
 

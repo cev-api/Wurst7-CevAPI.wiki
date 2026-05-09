@@ -13,6 +13,9 @@
 - Enter/Leave area notification option in chat with name, co-ordinates and block distance
 - Enter sound notifications with multiple different selectable note block sounds with optional cooldown
 - Customise the enter sound with any minecraft sound by entering its name and selecting custom in the dropdown
+- Supports pop-up alerts for player detection
+- Supports held items/armor detail for player detection
+- Supports Totem Pop alerts in chat
 
 ![ESP](https://i.imgur.com/ydpYuOm.png)
 

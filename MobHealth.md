@@ -7,7 +7,12 @@
 - Conforms to vanilla health status effects (poison, wither, frozen, absorption, hardcore, low health jittering).
 - Ignore NPCs and Armor Stands
 - Optionally can work through walls
+- Can now toggle an armor bar
+- Can now toggle a held items and potion effect status
+  - Will show a colored potion bottle representing the color of the other players status effect
+  - Will show the durability of main and offhand weapons as either a % or a bar
 
+![Fun](https://i.imgur.com/Pomns4Y.png)
 ![Hearts](https://i.imgur.com/FZ8Z0TK.png)
 
 ---
