@@ -5,6 +5,7 @@
 - Auto detect cracked/offline servers on connect (even when hack is disabled)
 - Reconnect to server and immediately send a command, such as /op player
 - Adds mixin buttons to disconnect/kick/ban screens for all cracked/offline servers that have the above functions
+- Added `Show disconnect buttons` setting to control whether OfflineSettings reconnect controls appear on the disconnect screen.
 
 ![Offline](https://i.imgur.com/PfAATSz.png)
 

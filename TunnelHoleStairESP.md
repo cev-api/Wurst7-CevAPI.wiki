@@ -15,6 +15,8 @@
   - `Chunks per tick` = scan speed
   - `Scan time budget` = hard CPU cap per tick (main FPS stabilizer)
   - `Refresh interval` = periodic full re-queue of in-range chunks to refresh stale detections
+  - `Adaptive movement scan` = automatically tightens scan area and increases near-priority throughput while moving/flying
+  - `Nearby priority radius` = always prioritizes chunk scans near your current position
   - Scan order prioritizes top-down passes to surface detections sooner
 - Accuracy controls:
   - `Air only` for stricter shape detection

@@ -1,7 +1,14 @@
 ### SpectatorMonitor
 
-- Actively checks if and when another player enters Specator Mode
-- Will alert via chat and or sounds
+- Detects when players enter or leave spectator mode based on tablist gamemode changes.
+- Chat alerts and sound alerts are independently toggleable.
+- Selectable alert sound (note block variants) and adjustable alert volume (0-200%).
+- Optional self-ignore so your own gamemode changes don't trigger alerts.
+- Optional staff alerts when known staff names appear in tablist.
+- Staff names are loaded from:
+  - `.minecraft/wurst/staff/global.txt`
+  - `.minecraft/wurst/staff/<server>.txt`
+  - One name per line (`#` comments supported, case-insensitive matching).
 
 ---
 

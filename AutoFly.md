@@ -7,6 +7,11 @@
 - Optionally stop on discovery of new or old chunks, portals or specific blocks or mobs.
 - Able to fly in a specified grid pattern with optional breadcrumb style pathing.
 - Optionally turns on Antisocial, AutoEat or AutoLeave whilst enabled and auto turns off when disabled.
+- ClickGUI start mode lets you choose what behavior starts when enabling from UI:
+  - Directional (`.autofly`)
+  - Chunk trail (`.autofly chunk`)
+  - Grid
+  - Waypoints
 - Comes with custom commands:
   - `.autofly <x> <y> <z> [height] [speed]` or `.autofly <x> <z> [height] [speed]` to AutoFly to a given waypoint (relative `~` values are supported as well as comma separated entries). Omitting Y causes it to simply land at the waypoint.
   - `.autofly next`/`.autofly prev(ious)` cycles the SeedMapper export list, while `.autofly stop|off|disable` turns off AutoFly.

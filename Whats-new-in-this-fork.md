@@ -323,6 +323,7 @@ Reports number of waypoints changed.
 - Optionally pin special items (from ItemESP list) to the top of the popup HUD
 - Optionally display enchantments of gear in lieu of the registry name
 - Optionally detect and display armor stands and their associated enchantments
+- Optionally detect crafted entities such as boats/rafts, glow item frames, paintings, and selected minecart variants
 
 ![Popup](https://i.imgur.com/VQw20x0.png)
 ![GUI](https://i.imgur.com/oZFLufE.png)
@@ -339,6 +340,7 @@ Reports number of waypoints changed.
 - Auto detect cracked/offline servers on connect (even when hack is disabled)
 - Reconnect to server and immediately send a command, such as /op player
 - Adds mixin buttons to disconnect/kick/ban screens for all cracked/offline servers that have the above functions
+- Added `Show disconnect buttons` setting to control whether OfflineSettings reconnect controls appear on the disconnect screen.
 
 ![Offline](https://i.imgur.com/PfAATSz.png)
 
@@ -398,6 +400,8 @@ Credits to [Trouser-Streak](https://github.com/etianl/Trouser-Streak/blob/main/s
 ### Custom Command Prefixes
 - In the Wurst Options menu you can now change your command prefix
 - Cycle through commonly used command prefixes by pressing the Command Prefix button
+- Command suggestions/autocomplete now include Wurst-prefixed commands directly in the chat suggestion list.
+- Works with custom prefixes and supports inline completion as you type.
 
 ![CMD](https://i.imgur.com/A79Het4.png)
 ![CMD3](https://i.imgur.com/veagIsN.png)
@@ -448,10 +452,12 @@ Credits to [Trouser-Streak](https://github.com/etianl/Trouser-Streak/blob/main/s
 
 ### Packet Delay
 - Delays incoming and/or outgoing packets into a queue.
-- Optional tick delay, then releases queued packets all at once.
+- Independent direction toggles: `Delay S2C` and `Delay C2S`.
+- Optional `Time delay` mode to release queued packets once delay threshold is reached.
 - Flushes the queue when disabled.
 - Keybind works even with GUIs open (chests, portals, etc.).
-- Tick count displayed in HackList
+- Queue count displayed in HackList.
+- Optional crosshair status text showing queue totals, active mode, and time-left estimate.
 
 ### Packet Rate (Limiter)
 - Monitors outgoing packets per seconds and shows it in the hack list
@@ -643,6 +649,11 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 - Optionally stop on discovery of portals or specific blocks or mobs.
 - Able to fly in a specified grid pattern with optional breadcrumb style pathing.
 - Optionally turns on Antisocial, AutoEat or AutoLeave whilst enabled and auto turns off when disabled.
+- ClickGUI start mode lets you choose what behavior starts when enabling from UI:
+  - Directional (`.autofly`)
+  - Chunk trail (`.autofly chunk`)
+  - Grid
+  - Waypoints
 - Comes with custom commands:
   - `.autofly <x> <y> <z> [height] [speed]` or `.autofly <x> <z> [height] [speed]` to AutoFly to a given waypoint (relative `~` values are supported as well as comma separated entries). Omitting Y causes it to simply land at the waypoint.
   - `.autofly next`/`.autofly prev(ious)` cycles the SeedMapper export list, while `.autofly stop|off|disable` turns off AutoFly.
@@ -762,6 +773,7 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
   `gpt-5.1-chat-latest`, `gpt-5-chat-latest`, `gpt-5.1`, `gpt-5`,
   `gpt-4.1`, `gpt-5-mini`, `gpt-4.1-mini`, `gpt-4o-mini`,
   `gpt-4.1-nano`, `gpt-5-nano`.
+- Added DeepSeek support as an additional provider/model option.
 - Generation controls: max tokens, temperature, max output chars.
 - Timing controls: min reply gap, min unsolicited gap, optional queued scheduling for gap-blocked replies, WPM pacing (toggle + words-per-minute), and max concurrent requests.
 - Debug mode can print raw OpenAI request/response JSON in the console.
@@ -865,6 +877,8 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
   - `Chunks per tick` = scan speed
   - `Scan time budget` = hard CPU cap per tick (main FPS stabilizer)
   - `Refresh interval` = periodic full re-queue of in-range chunks to refresh stale detections
+  - `Adaptive movement scan` = automatically tightens scan area and increases near-priority throughput while moving/flying
+  - `Nearby priority radius` = always prioritizes chunk scans near your current position
   - Scan order prioritizes top-down passes to surface detections sooner
 - Accuracy controls:
   - `Air only` for stricter shape detection
@@ -914,8 +928,15 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 
 ### SpectatorMonitor
 
-- Actively checks if and when another player enters Specator Mode
-- Will alert via chat and or sounds
+- Detects when players enter or leave spectator mode based on tablist gamemode changes.
+- Chat alerts and sound alerts are independently toggleable.
+- Selectable alert sound (note block variants) and adjustable alert volume (0-200%).
+- Optional self-ignore so your own gamemode changes don't trigger alerts.
+- Optional staff alerts when known staff names appear in tablist.
+- Staff names are loaded from:
+  - `.minecraft/wurst/staff/global.txt`
+  - `.minecraft/wurst/staff/<server>.txt`
+  - One name per line (`#` comments supported, case-insensitive matching).
 
 ### BedrockStash
 
@@ -995,14 +1016,23 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 - Designed for automation players who are legitimately AFK or are running MC externally in a niche configuration and need game updates.
 
 ### OppStats
-- Tracks players per server and builds a progressive dossier with join/leave history, deaths, kills, ping, gamemode, distance, health, absorption, armor, and held/equipped items.
-- Includes a dedicated UI, server-specific save data, and optional NPC filtering.
+- Tracks players per server and writes persistent profiles to `wurst/oppstats/<server>.json`.
+- Tracks online and historical players with join count, last join, last leave, and last seen timestamps.
+- Captures live combat profile data: ping, gamemode, distance, health, absorption, armor value, and full equipment snapshot.
+- Tracks per-slot equipment changes (main hand, off hand, armor) and stores recent observed items with timestamps.
+- Parses enchantments from standard enchants, stored enchants, and lore-derived enchant text.
+- Keeps an event timeline (join/leave and major equipment changes) for each player profile.
+- Includes a dedicated UI with clipboard export and optional NPC/lobby-bot filtering.
 
 ![Stats](https://i.imgur.com/0fiFdEh.png)
 
 ### NecoMode
 - All living entities become Neco-Arc
 - Adjustable settings to set what type of mob or if players are included or not
+- Added filtering toggles:
+  - `Exclude players`
+  - `Only passive mobs`
+  - `Only aggressive mobs`
 
 ![Before](https://i.imgur.com/rmM3Tuj.png)
 ![After](https://i.imgur.com/npJpjZT.png)
@@ -1017,7 +1047,49 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 - Accepts comma-separated keywords so you can filter multiple mod names in one setting.
 - Designed to pair with HideWurst: HideWurst hides Wurst itself, while HideModMenu extends that behavior to other selected mods.
 
+### AntiProjectile
+
+- Automatically punches incoming fireballs and shulker bullets before impact.
+- Silent Aim toggle (enabled by default): rotates server-side like Killaura without turning your camera.
+- Optional visible aiming mode if you want client-side turning instead.
+- Configurable range and attack cooldown.
+- Optional hand swing toggle.
+- Optional inventory-screen bypass (`Ignore inventory`) so it can still react while containers are open.
+
+### Backtrack
+
+- Briefly delays incoming enemy movement-related packets after you attack, making server-side positions easier to hit.
+- Configurable attack window (`Last attack time`) to control how long backtracking stays active after a hit.
+- Configurable delay in milliseconds for how far packets are held.
+- Range-limited targeting so packet delay only applies near the current fight.
+- Optional `Pause on hurt` behavior to flush immediately while target hurt-time is active.
+- Shows queued packet count in the hack list while active.
+
+### FakeLag
+
+- Holds back movement packets in short bursts to desync your visible position from server timing.
+- Modes:
+  - `Constant`: always queues movement packets while active.
+  - `Dynamic`: queues only when enemies are nearby (within configured range).
+- Configurable delay (`Delay`) and post-flush recovery window (`Recoil time`).
+- Optional `Flush on attack` to instantly release queued packets when attacking/swinging.
+- Shows queued packet count in the hack list while active.
+
+### EntityControl
+
+- Lets you control rideable entities without requiring normal saddle restrictions.
+- `Enforce saddled`: treats rideables as saddled for control checks.
+- `Enforce jump strength`: applies a minimum horse jump strength for consistent movement.
+- `Enforce control` (default on): forces mounted horses to accept rider movement input.
+
+### MobOwners
+
+- Shows ownership info for tamable mobs and horses directly in entity labels.
+- Optional projectile ownership display via `Projectiles` toggle.
+- Resolves owner names from currently loaded players and caches them.
+- Optional fallback to shortened owner UUID when player name is unknown.
+
 ---
 
 Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
-Children: [[New GUI (AltGUI)|New-GUI-AltGUI]] | [[New GUI (XPGUI)|XPGUI]] | [[MobSearch|MobSearch]] | [[BedESP|BedESP]] | [[SignESP|SignESP]] | [[WorkstationESP|WorkstationESP]] | [[RedstoneESP|RedstoneESP]] | [[TridentESP|TridentESP]] | [[LavaWaterESP|LavaWaterESP]] | [[Waypoints|Waypoints]] | [[Chest Search|Chest-Search]] | [[Breadcrumbs|Breadcrumbs]] | [[LogoutSpots|LogoutSpots]] | [[AutoDisenchant|AutoDisenchant]] | [[SignFramePassThrough|SignFramePassThrough]] | [[Location on Disconnect|Location-on-Disconnect]] | [[Antisocial|Antisocial]] | [[Anti-Fingerprint|Anti-Fingerprint]] | [[Cheat Detect|Cheat-Detect]] | [[SurfaceXRay|SurfaceXRay]] | [[AntiDrop|AntiDrop]] | [[EnchantmentHandler|EnchantmentHandler]] | [[SafeTP|SafeTP]] | [[AutoMace|AutoMace]] | [[WindChargeKey|WindChargeKey]] | [[XCarryHack|XCarryHack]] | [[BeaconExploit|BeaconExploit]] | [[TrialSpawnerESP|TrialSpawnerESP]] | [[QuickShulker|QuickShulker]] | [[AutoTrader|AutoTrader]] | [[AntiBlast|AntiBlast]] | [[ItemHandler|ItemHandler]] | [[TargetPlace|TargetPlace]] | [[OfflineSettings|OfflineSettings]] | [[CoordLogger|CoordLogger]] | [[SeedMapperHelper|SeedMapperHelper]] | [[LootSearch|LootSearch]] | [[SpearAssist|SpearAssist]] | [[Custom Command Prefixes|Custom-Command-Prefixes]] | [[Outreach|Outreach]] | [[PearlESP|PearlESP]] | [[Preset Manager|Preset-Manager]] | [[Anticheat Detector|Anticheat-Detector]] | [[Livestream Detector|Livestream-Detector]] | [[Packet Delay|Packet-Delay]] | [[Packet Rate (Limiter)|Packet-Rate-Limiter]] | [[AirWalk|AirWalk]] | [[AntiVoid|AntiVoid]] | [[ElytraFlight|ElytraFlight]] | [[WardenESP|WardenESP]] | [[MeasurementESP|MeasurementESP]] | [[ChorusFruit|ChorusFruit]] | [[UI-Utils|UI-Utils]] | [[Towny|Towny]] | [[InfiniteReach|InfiniteReach]] | [[BedrockEscape|BedrockEscape]] | [[SusNoMore|SusNoMore]] | [[SpawnRadius|SpawnRadius]] | [[Durability HUD|Durability-HUD]] | [[DamageDetect|DamageDetect]] | [[Teleport|Teleport]] | [[LootRunner|LootRunner]] | [[KickForensics|KickForensics]] | [[PacketFirewall|PacketFirewall]] | [[HideWurst|HideWurst]] | [[AutoFly|AutoFly]] | [[BundleDupe|BundleDupe]] | [[BookBot|BookBot]] | [[SilkOnly|SilkOnly]] | [[MobHealth|MobHealth]] | [[GameStats|GameStats]] | [[AdvancedPacketTool|AdvancedPacketTool]] | [[NewerNewChunks|NewerNewChunks]] | [[ClientChatOverlay|ClientChatOverlay]] | [[AutoChat|AutoChat]] | [[Mention|Mention]] | [[Force Allow Chats|Force-Allow-Chats]] | [[MusicAura|MusicAura]] | [[ElytraInfo|ElytraInfo]] | [[NoPlayerChat|NoPlayerChat]] | [[CommandScanner|CommandScanner]] | [[Performance Overlay (Per-Hack Profiler)|Performance-Overlay-Per-Hack-Profiler]] | [[PearlIntercept|PearlIntercept]] | [[PlayerSonar|PlayerSonar]] | [[TunnelHoleStairESP|TunnelHoleStairESP]] | [[Mapa (Minimap/ESP Combo)|Mapa-MinimapESP-Combo]] | [[MiningEvidence|MiningEvidence]] | [[SpectatorMonitor|SpectatorMonitor]] | [[BedrockStash|BedrockStash]] | [[Discord Rich Presence|Discord-Rich-Presence]] | [[Friend/Donator Capes|Friend-and-Donator-Capes]] | [[BedBreakAura|BedBreakAura]] | [[ShieldSwing|ShieldSwing]] | [[PlaceNBreak|PlaceNBreak]] | [[BarrierESP|BarrierESP]] | [[RenderAdjust|RenderAdjust]] | [[ViewModel|ViewModel]] | [[WebhookAlerts|WebhookAlerts]] | [[OppStats|OppStats]] | [[NecoMode|NecoMode]] | [[RoofESP|RoofESP]] | [[HideModMenu|HideModMenu]]
+Children: [[New GUI (AltGUI)|New-GUI-AltGUI]] | [[New GUI (XPGUI)|XPGUI]] | [[MobSearch|MobSearch]] | [[BedESP|BedESP]] | [[SignESP|SignESP]] | [[WorkstationESP|WorkstationESP]] | [[RedstoneESP|RedstoneESP]] | [[TridentESP|TridentESP]] | [[LavaWaterESP|LavaWaterESP]] | [[Waypoints|Waypoints]] | [[Chest Search|Chest-Search]] | [[Breadcrumbs|Breadcrumbs]] | [[LogoutSpots|LogoutSpots]] | [[AutoDisenchant|AutoDisenchant]] | [[SignFramePassThrough|SignFramePassThrough]] | [[Location on Disconnect|Location-on-Disconnect]] | [[Antisocial|Antisocial]] | [[Anti-Fingerprint|Anti-Fingerprint]] | [[Cheat Detect|Cheat-Detect]] | [[SurfaceXRay|SurfaceXRay]] | [[AntiDrop|AntiDrop]] | [[EnchantmentHandler|EnchantmentHandler]] | [[SafeTP|SafeTP]] | [[AutoMace|AutoMace]] | [[WindChargeKey|WindChargeKey]] | [[XCarryHack|XCarryHack]] | [[BeaconExploit|BeaconExploit]] | [[TrialSpawnerESP|TrialSpawnerESP]] | [[QuickShulker|QuickShulker]] | [[AutoTrader|AutoTrader]] | [[AntiBlast|AntiBlast]] | [[ItemHandler|ItemHandler]] | [[TargetPlace|TargetPlace]] | [[OfflineSettings|OfflineSettings]] | [[CoordLogger|CoordLogger]] | [[SeedMapperHelper|SeedMapperHelper]] | [[LootSearch|LootSearch]] | [[SpearAssist|SpearAssist]] | [[Custom Command Prefixes|Custom-Command-Prefixes]] | [[Outreach|Outreach]] | [[PearlESP|PearlESP]] | [[Preset Manager|Preset-Manager]] | [[Anticheat Detector|Anticheat-Detector]] | [[Livestream Detector|Livestream-Detector]] | [[Packet Delay|Packet-Delay]] | [[Packet Rate (Limiter)|Packet-Rate-Limiter]] | [[AirWalk|AirWalk]] | [[AntiVoid|AntiVoid]] | [[ElytraFlight|ElytraFlight]] | [[WardenESP|WardenESP]] | [[MeasurementESP|MeasurementESP]] | [[ChorusFruit|ChorusFruit]] | [[UI-Utils|UI-Utils]] | [[Towny|Towny]] | [[InfiniteReach|InfiniteReach]] | [[BedrockEscape|BedrockEscape]] | [[SusNoMore|SusNoMore]] | [[SpawnRadius|SpawnRadius]] | [[Durability HUD|Durability-HUD]] | [[DamageDetect|DamageDetect]] | [[Teleport|Teleport]] | [[LootRunner|LootRunner]] | [[KickForensics|KickForensics]] | [[PacketFirewall|PacketFirewall]] | [[HideWurst|HideWurst]] | [[AutoFly|AutoFly]] | [[BundleDupe|BundleDupe]] | [[BookBot|BookBot]] | [[SilkOnly|SilkOnly]] | [[MobHealth|MobHealth]] | [[GameStats|GameStats]] | [[AdvancedPacketTool|AdvancedPacketTool]] | [[NewerNewChunks|NewerNewChunks]] | [[ClientChatOverlay|ClientChatOverlay]] | [[AutoChat|AutoChat]] | [[Mention|Mention]] | [[Force Allow Chats|Force-Allow-Chats]] | [[MusicAura|MusicAura]] | [[ElytraInfo|ElytraInfo]] | [[NoPlayerChat|NoPlayerChat]] | [[CommandScanner|CommandScanner]] | [[Performance Overlay (Per-Hack Profiler)|Performance-Overlay-Per-Hack-Profiler]] | [[PearlIntercept|PearlIntercept]] | [[PlayerSonar|PlayerSonar]] | [[TunnelHoleStairESP|TunnelHoleStairESP]] | [[Mapa (Minimap/ESP Combo)|Mapa-MinimapESP-Combo]] | [[MiningEvidence|MiningEvidence]] | [[SpectatorMonitor|SpectatorMonitor]] | [[BedrockStash|BedrockStash]] | [[Discord Rich Presence|Discord-Rich-Presence]] | [[Friend/Donator Capes|Friend-and-Donator-Capes]] | [[BedBreakAura|BedBreakAura]] | [[ShieldSwing|ShieldSwing]] | [[PlaceNBreak|PlaceNBreak]] | [[BarrierESP|BarrierESP]] | [[RenderAdjust|RenderAdjust]] | [[ViewModel|ViewModel]] | [[WebhookAlerts|WebhookAlerts]] | [[OppStats|OppStats]] | [[NecoMode|NecoMode]] | [[RoofESP|RoofESP]] | [[HideModMenu|HideModMenu]] | [[AntiProjectile|AntiProjectile]] | [[Backtrack|Backtrack]] | [[FakeLag|FakeLag]] | [[EntityControl|EntityControl]] | [[MobOwners|MobOwners]]

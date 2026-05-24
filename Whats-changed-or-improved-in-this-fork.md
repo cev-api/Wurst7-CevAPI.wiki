@@ -28,6 +28,7 @@ Highlights dropped, equipped, and framed items with powerful filters and customi
 - Ignore list: using keywords or specific item names you can exclude items from being highlighted entirely.
 - Entity ignore: Can ignore other players, armor stands etc
 - Detects XP Orbs and allows for different coloring or disabling entirely.
+- ItemTags integration: supports showing item label/count style overlays for tracked dropped items, with special-item filters and styling inherited from ItemESP settings.
 
 Examples:  
 - Highlight skulls → Item ID: `minecraft:player_head`, special color: magenta, outline-only ON.  
@@ -129,6 +130,7 @@ Examples:
 - Live updates for selected blocks, meaning you can adjust them on the fly without resetting the hack
 - Added tracer option
 - Added sticky area mode which makes the scan anchored instead of re-centering when you move
+- Added area selector to control chunk scan coverage around you.
 - Updated natural blocks list to latest versions (including trial chambers)
 - Added HackList count
 
@@ -281,6 +283,9 @@ Examples:
   - `Options Location`, `Hack Toggle Chat`, `Hide Enable Button`, `HideWurst`, `Command Prefix`, `Custom Capes`, `Force Allow Chats`
   - Discord presence controls (`on/off`, status preset, show server IP, show username)
   - Privacy controls (`Disable Telemetry`, `Disable Signatures`, `Unsafe Chat Toast`) plus `Connection Log` + `Connection Font`
+  - `Custom Mojang logo background` toggle and custom `Mojang logo background color` picker
+  - `Show Offline Buttons` toggle for OfflineSettings disconnect-screen controls
+- `Show RP Buttons` label updated to `Resource Pack Buttons`.
 - Added recovery/utility actions directly in the menu:
   - `Presets`, `Keybinds`, `Alt Manager`
   - `Reconnect Last Server`, `Reconnect as Random Alt`, `Reconnect as Random Name`, random reconnect toggle
@@ -386,6 +391,9 @@ Examples:
 - Can sort servers by name, version and player count
 - Can import and export a JSON list of your server collection
   - Can support saving the panel locations, if panels are removed/renamed they will go into the main middle panel
+- Added integrated server search box across panel lists.
+  - Supports logical query operators: `AND`, `OR`, and `NOT`
+  - Supports quoted terms for exact multi-word matching
 
 ![3 Panel](https://i.imgur.com/AQkofr5.png)
 ![2 Panel](https://i.imgur.com/DJPPuR2.png)

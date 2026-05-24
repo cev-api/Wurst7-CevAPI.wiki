@@ -5,6 +5,9 @@
   - `Options Location`, `Hack Toggle Chat`, `Hide Enable Button`, `HideWurst`, `Command Prefix`, `Custom Capes`, `Force Allow Chats`
   - Discord presence controls (`on/off`, status preset, show server IP, show username)
   - Privacy controls (`Disable Telemetry`, `Disable Signatures`, `Unsafe Chat Toast`) plus `Connection Log` + `Connection Font`
+  - `Custom Mojang logo background` toggle and custom `Mojang logo background color` picker
+  - `Show Offline Buttons` toggle for OfflineSettings disconnect-screen controls
+- `Show RP Buttons` label updated to `Resource Pack Buttons`.
 - Added recovery/utility actions directly in the menu:
   - `Presets`, `Keybinds`, `Alt Manager`
   - `Reconnect Last Server`, `Reconnect as Random Alt`, `Reconnect as Random Name`, random reconnect toggle

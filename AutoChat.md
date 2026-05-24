@@ -1,6 +1,7 @@
 ### AutoChat
 - AutoChat watches incoming chat and keeps a rolling context history (configurable size).
-- API key source: setting or `WURST_OPENAI_KEY` (set in Java/Minecraft, not your PC).
+- API key source: `WURST_OPENAI_KEY` or `WURST_DEEPSEEK_KEY` (set in Java/Minecraft, not your PC).
+  - Can also set in-game (Not recommended)
 - Replies when directly addressed, in clear 1-on-1 chat, or freely based on configurable butt-in chance.
 - Can prioritize the newest message while keeping older lines as secondary context.
 - Mention detection supports your username plus nickname/derivative variants.
@@ -12,6 +13,7 @@
   `gpt-5.1-chat-latest`, `gpt-5-chat-latest`, `gpt-5.1`, `gpt-5`,
   `gpt-4.1`, `gpt-5-mini`, `gpt-4.1-mini`, `gpt-4o-mini`,
   `gpt-4.1-nano`, `gpt-5-nano`.
+- Added DeepSeek support as an additional provider/model option.
 - Generation controls: max tokens, temperature, max output chars.
 - Timing controls: min reply gap, min unsolicited gap, optional queued scheduling for gap-blocked replies, WPM pacing (toggle + words-per-minute), and max concurrent requests.
 - Debug mode can print raw OpenAI request/response JSON in the console.

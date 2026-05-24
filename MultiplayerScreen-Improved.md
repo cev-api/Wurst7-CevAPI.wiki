@@ -10,6 +10,9 @@
 - Can sort servers by name, version and player count
 - Can import and export a JSON list of your server collection
   - Can support saving the panel locations, if panels are removed/renamed they will go into the main middle panel
+- Added integrated server search box across panel lists.
+  - Supports logical query operators: `AND`, `OR`, and `NOT`
+  - Supports quoted terms for exact multi-word matching
 
 ![3 Panel](https://i.imgur.com/AQkofr5.png)
 ![2 Panel](https://i.imgur.com/DJPPuR2.png)
