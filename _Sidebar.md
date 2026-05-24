@@ -63,6 +63,7 @@
   - [[Livestream Detector|Livestream-Detector]]
   - [[Packet Delay|Packet-Delay]]
   - [[Packet Rate (Limiter)|Packet-Rate-Limiter]]
+  - [[NbtSizeCounter|NbtSizeCounter]]
   - [[AirWalk|AirWalk]]
   - [[AntiVoid|AntiVoid]]
   - [[ElytraFlight|ElytraFlight]]
