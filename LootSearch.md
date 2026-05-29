@@ -4,6 +4,7 @@
 - Sorted by closest chest.
 - You can search for specific loot and set a waypoint towards it.
 - Supports enchantments.
+- Can compare opened chests against exported structure loot data and report mismatches.
 - Will not function without a valid SeedMapper or LootProbe loot export JSON for the server you're in.
 
 ![Loot](https://i.imgur.com/pe7bbAB.png)

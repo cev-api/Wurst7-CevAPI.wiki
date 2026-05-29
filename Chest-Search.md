@@ -5,6 +5,7 @@
  - Able to delete entries
  - Able to determine and search for weapon/armor, potion and book enchantments
 - Visually search all scanned chests for content based on keywords
+- Can compare opened chests against exported loot data and report mismatches
 - Create an ESP highlight of the chest that has your desired item or create a waypoint to track the chest down
 - Chests are auto-removed if it has been detected as broken/missing
 - Adjustable Waypoint and ESP timeout

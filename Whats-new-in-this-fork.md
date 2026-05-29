@@ -647,13 +647,16 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 - Able to somewhat path around blocks it crashes into either by moving around it or flying above it.
 - Auto lands and turns off flight when complete.
 - Optionally stop on discovery of portals or specific blocks or mobs.
-- Able to fly in a specified grid pattern with optional breadcrumb style pathing.
-- Optionally turns on Antisocial, AutoEat or AutoLeave whilst enabled and auto turns off when disabled.
 - ClickGUI start mode lets you choose what behavior starts when enabling from UI:
   - Directional (`.autofly`)
   - Chunk trail (`.autofly chunk`)
   - Grid
   - Waypoints
+- Able to fly in a specified grid pattern with optional breadcrumb style pathing.
+- Chunk-trail mode got better corridor following, wall nudging/centering, forward-progress tracking, trail-end abort tuning, and portal stop support.
+- Can suppress NewerNewChunks rendering while chunk mode is active.
+- Old/new chunk transitions now stop more reliably.
+- Optionally turns on Antisocial, AutoEat or AutoLeave whilst enabled and auto turns off when disabled.
 - Comes with custom commands:
   - `.autofly <x> <y> <z> [height] [speed]` or `.autofly <x> <z> [height] [speed]` to AutoFly to a given waypoint (relative `~` values are supported as well as comma separated entries). Omitting Y causes it to simply land at the waypoint.
   - `.autofly next`/`.autofly prev(ious)` cycles the SeedMapper export list, while `.autofly stop|off|disable` turns off AutoFly.
@@ -741,6 +744,7 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 - Optional alarms for newly detected chunks (rings, delay, volume, pitch).
 - Can save/load cached chunk detections per server + dimension, with optional auto-reload.
 - Includes one-click chunk cache delete (double-press confirm).
+- Can suppress its overlay while AutoFly chunk-trail mode is running.
 - Note: Nether results are heuristic and can produce false positives/negatives.
 - Inspired by [Trouser-Streak's NewerNewChunks](https://github.com/etianl/Trouser-Streak/blob/main/src/main/java/pwn/noobs/trouserstreak/modules/NewerNewChunks.java)
 
@@ -774,6 +778,9 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
   `gpt-4.1`, `gpt-5-mini`, `gpt-4.1-mini`, `gpt-4o-mini`,
   `gpt-4.1-nano`, `gpt-5-nano`.
 - Added DeepSeek support as an additional provider/model option.
+- Models are now filtered by provider, with separate API keys for OpenAI and DeepSeek.
+- DeepSeek-specific reasoning/thinking controls are available when using that provider.
+- Usage tracking can show token and cost totals in the HackList.
 - Generation controls: max tokens, temperature, max output chars.
 - Timing controls: min reply gap, min unsolicited gap, optional queued scheduling for gap-blocked replies, WPM pacing (toggle + words-per-minute), and max concurrent requests.
 - Debug mode can print raw OpenAI request/response JSON in the console.
@@ -1104,7 +1111,43 @@ Notes:
 - This is a client-side estimate based on data your client actually knows
 - Unopened or unsynced server inventories cannot be measured accurately until data is sent to the client
 
+### PotESP
+- Highlights suspicious decorated pots by checking their stored contents against the usual natural/trial loot set.
+- Can search by chunk area with optional sticky-area anchoring so results stay mapped as you move.
+- Optional chat alerts and sound alerts when a suspicious pot is found.
+- Optional tracer flash, ESP color, and `HackList` count display.
+- Optional above-ground filter with configurable Y limit.
+- Renders boxes and tracers around suspicious pots.
+
+### StasisDetector
+- Finds pearl stasis chambers by looking for soul sand or soul soil with a bubble-column stack above it.
+- Search area is configurable, with a result limit to keep the overlay manageable.
+- Can be limited to the Overworld and/or End.
+- Optional chat alerts and sound alerts when a new chamber is detected.
+- Sound choice is configurable, including note block, XP pickup, UI click, amethyst, bell, and item pickup sounds.
+- Renders boxes and tracers and shows the current count in the HackList.
+
+### InstantCommand
+- Spams a configured command immediately after joining a server.
+- Command text accepts or omits the leading slash.
+- Configurable commands-per-tick lets you tune how aggressively it sends packets.
+- Runs for a short burst after join, then stops automatically.
+
+### JoinDrop
+- Drops selected item types right after joining a server.
+- Supports shulkers, bundles, and book-and-quill items, plus an `All` mode.
+- Can drop from the hotbar, inventory, and offhand.
+- Optional `Disable after complete` turns the hack off once the selected items are gone.
+
+### SuperInstaMine
+- Attempts to packet-spam blocks into near-instant mining with optional multi-block patterns around the target.
+- Supports whitelist or blacklist block lists so you can decide which blocks to include or skip.
+- Tool checker can limit extra packets to situations where you are holding the correct tool.
+- Break modes range from single-block spam to larger cross and cube patterns, with optional auto-orient for direction-sensitive patterns.
+- Optional delay between break cycles, swing animation, and rotation.
+- Can render an overlay on the target blocks with box/tracer style controls, colors, and opacity settings.
+
 ---
 
 Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
-Children: [[New GUI (AltGUI)|New-GUI-AltGUI]] | [[New GUI (XPGUI)|XPGUI]] | [[MobSearch|MobSearch]] | [[BedESP|BedESP]] | [[SignESP|SignESP]] | [[WorkstationESP|WorkstationESP]] | [[RedstoneESP|RedstoneESP]] | [[TridentESP|TridentESP]] | [[LavaWaterESP|LavaWaterESP]] | [[Waypoints|Waypoints]] | [[Chest Search|Chest-Search]] | [[Breadcrumbs|Breadcrumbs]] | [[LogoutSpots|LogoutSpots]] | [[AutoDisenchant|AutoDisenchant]] | [[SignFramePassThrough|SignFramePassThrough]] | [[Location on Disconnect|Location-on-Disconnect]] | [[Antisocial|Antisocial]] | [[Anti-Fingerprint|Anti-Fingerprint]] | [[Cheat Detect|Cheat-Detect]] | [[SurfaceXRay|SurfaceXRay]] | [[AntiDrop|AntiDrop]] | [[EnchantmentHandler|EnchantmentHandler]] | [[SafeTP|SafeTP]] | [[AutoMace|AutoMace]] | [[WindChargeKey|WindChargeKey]] | [[XCarryHack|XCarryHack]] | [[BeaconExploit|BeaconExploit]] | [[TrialSpawnerESP|TrialSpawnerESP]] | [[QuickShulker|QuickShulker]] | [[AutoTrader|AutoTrader]] | [[AntiBlast|AntiBlast]] | [[ItemHandler|ItemHandler]] | [[TargetPlace|TargetPlace]] | [[OfflineSettings|OfflineSettings]] | [[CoordLogger|CoordLogger]] | [[SeedMapperHelper|SeedMapperHelper]] | [[LootSearch|LootSearch]] | [[SpearAssist|SpearAssist]] | [[Custom Command Prefixes|Custom-Command-Prefixes]] | [[Outreach|Outreach]] | [[PearlESP|PearlESP]] | [[Preset Manager|Preset-Manager]] | [[Anticheat Detector|Anticheat-Detector]] | [[Livestream Detector|Livestream-Detector]] | [[Packet Delay|Packet-Delay]] | [[Packet Rate (Limiter)|Packet-Rate-Limiter]] | [[AirWalk|AirWalk]] | [[AntiVoid|AntiVoid]] | [[ElytraFlight|ElytraFlight]] | [[WardenESP|WardenESP]] | [[MeasurementESP|MeasurementESP]] | [[ChorusFruit|ChorusFruit]] | [[UI-Utils|UI-Utils]] | [[Towny|Towny]] | [[InfiniteReach|InfiniteReach]] | [[BedrockEscape|BedrockEscape]] | [[SusNoMore|SusNoMore]] | [[SpawnRadius|SpawnRadius]] | [[Durability HUD|Durability-HUD]] | [[DamageDetect|DamageDetect]] | [[Teleport|Teleport]] | [[LootRunner|LootRunner]] | [[KickForensics|KickForensics]] | [[PacketFirewall|PacketFirewall]] | [[HideWurst|HideWurst]] | [[AutoFly|AutoFly]] | [[BundleDupe|BundleDupe]] | [[BookBot|BookBot]] | [[SilkOnly|SilkOnly]] | [[MobHealth|MobHealth]] | [[GameStats|GameStats]] | [[AdvancedPacketTool|AdvancedPacketTool]] | [[NewerNewChunks|NewerNewChunks]] | [[ClientChatOverlay|ClientChatOverlay]] | [[AutoChat|AutoChat]] | [[Mention|Mention]] | [[Force Allow Chats|Force-Allow-Chats]] | [[MusicAura|MusicAura]] | [[ElytraInfo|ElytraInfo]] | [[NoPlayerChat|NoPlayerChat]] | [[CommandScanner|CommandScanner]] | [[Performance Overlay (Per-Hack Profiler)|Performance-Overlay-Per-Hack-Profiler]] | [[PearlIntercept|PearlIntercept]] | [[PlayerSonar|PlayerSonar]] | [[TunnelHoleStairESP|TunnelHoleStairESP]] | [[Mapa (Minimap/ESP Combo)|Mapa-MinimapESP-Combo]] | [[MiningEvidence|MiningEvidence]] | [[SpectatorMonitor|SpectatorMonitor]] | [[BedrockStash|BedrockStash]] | [[Discord Rich Presence|Discord-Rich-Presence]] | [[Friend/Donator Capes|Friend-and-Donator-Capes]] | [[BedBreakAura|BedBreakAura]] | [[ShieldSwing|ShieldSwing]] | [[PlaceNBreak|PlaceNBreak]] | [[BarrierESP|BarrierESP]] | [[RenderAdjust|RenderAdjust]] | [[ViewModel|ViewModel]] | [[WebhookAlerts|WebhookAlerts]] | [[OppStats|OppStats]] | [[NecoMode|NecoMode]] | [[RoofESP|RoofESP]] | [[HideModMenu|HideModMenu]] | [[AntiProjectile|AntiProjectile]] | [[Backtrack|Backtrack]] | [[FakeLag|FakeLag]] | [[EntityControl|EntityControl]] | [[MobOwners|MobOwners]] | [[NbtSizeCounter|NbtSizeCounter]]
+Children: [[New GUI (AltGUI)|New-GUI-AltGUI]] | [[New GUI (XPGUI)|XPGUI]] | [[MobSearch|MobSearch]] | [[BedESP|BedESP]] | [[SignESP|SignESP]] | [[WorkstationESP|WorkstationESP]] | [[RedstoneESP|RedstoneESP]] | [[TridentESP|TridentESP]] | [[LavaWaterESP|LavaWaterESP]] | [[Waypoints|Waypoints]] | [[Chest Search|Chest-Search]] | [[Breadcrumbs|Breadcrumbs]] | [[LogoutSpots|LogoutSpots]] | [[AutoDisenchant|AutoDisenchant]] | [[SignFramePassThrough|SignFramePassThrough]] | [[Location on Disconnect|Location-on-Disconnect]] | [[Antisocial|Antisocial]] | [[Anti-Fingerprint|Anti-Fingerprint]] | [[Cheat Detect|Cheat-Detect]] | [[SurfaceXRay|SurfaceXRay]] | [[AntiDrop|AntiDrop]] | [[EnchantmentHandler|EnchantmentHandler]] | [[SafeTP|SafeTP]] | [[AutoMace|AutoMace]] | [[WindChargeKey|WindChargeKey]] | [[XCarryHack|XCarryHack]] | [[BeaconExploit|BeaconExploit]] | [[TrialSpawnerESP|TrialSpawnerESP]] | [[QuickShulker|QuickShulker]] | [[AutoTrader|AutoTrader]] | [[AntiBlast|AntiBlast]] | [[ItemHandler|ItemHandler]] | [[TargetPlace|TargetPlace]] | [[OfflineSettings|OfflineSettings]] | [[CoordLogger|CoordLogger]] | [[SeedMapperHelper|SeedMapperHelper]] | [[LootSearch|LootSearch]] | [[SpearAssist|SpearAssist]] | [[Custom Command Prefixes|Custom-Command-Prefixes]] | [[Outreach|Outreach]] | [[PearlESP|PearlESP]] | [[Preset Manager|Preset-Manager]] | [[Anticheat Detector|Anticheat-Detector]] | [[Livestream Detector|Livestream-Detector]] | [[Packet Delay|Packet-Delay]] | [[Packet Rate (Limiter)|Packet-Rate-Limiter]] | [[AirWalk|AirWalk]] | [[AntiVoid|AntiVoid]] | [[ElytraFlight|ElytraFlight]] | [[WardenESP|WardenESP]] | [[MeasurementESP|MeasurementESP]] | [[ChorusFruit|ChorusFruit]] | [[UI-Utils|UI-Utils]] | [[Towny|Towny]] | [[InfiniteReach|InfiniteReach]] | [[BedrockEscape|BedrockEscape]] | [[SusNoMore|SusNoMore]] | [[SpawnRadius|SpawnRadius]] | [[Durability HUD|Durability-HUD]] | [[DamageDetect|DamageDetect]] | [[Teleport|Teleport]] | [[LootRunner|LootRunner]] | [[KickForensics|KickForensics]] | [[PacketFirewall|PacketFirewall]] | [[HideWurst|HideWurst]] | [[AutoFly|AutoFly]] | [[BundleDupe|BundleDupe]] | [[BookBot|BookBot]] | [[SilkOnly|SilkOnly]] | [[MobHealth|MobHealth]] | [[GameStats|GameStats]] | [[AdvancedPacketTool|AdvancedPacketTool]] | [[NewerNewChunks|NewerNewChunks]] | [[ClientChatOverlay|ClientChatOverlay]] | [[AutoChat|AutoChat]] | [[Mention|Mention]] | [[Force Allow Chats|Force-Allow-Chats]] | [[MusicAura|MusicAura]] | [[ElytraInfo|ElytraInfo]] | [[NoPlayerChat|NoPlayerChat]] | [[CommandScanner|CommandScanner]] | [[Performance Overlay (Per-Hack Profiler)|Performance-Overlay-Per-Hack-Profiler]] | [[PearlIntercept|PearlIntercept]] | [[PlayerSonar|PlayerSonar]] | [[TunnelHoleStairESP|TunnelHoleStairESP]] | [[Mapa (Minimap/ESP Combo)|Mapa-MinimapESP-Combo]] | [[MiningEvidence|MiningEvidence]] | [[SpectatorMonitor|SpectatorMonitor]] | [[BedrockStash|BedrockStash]] | [[Discord Rich Presence|Discord-Rich-Presence]] | [[Friend/Donator Capes|Friend-and-Donator-Capes]] | [[BedBreakAura|BedBreakAura]] | [[ShieldSwing|ShieldSwing]] | [[PlaceNBreak|PlaceNBreak]] | [[BarrierESP|BarrierESP]] | [[RenderAdjust|RenderAdjust]] | [[ViewModel|ViewModel]] | [[WebhookAlerts|WebhookAlerts]] | [[OppStats|OppStats]] | [[NecoMode|NecoMode]] | [[RoofESP|RoofESP]] | [[HideModMenu|HideModMenu]] | [[AntiProjectile|AntiProjectile]] | [[Backtrack|Backtrack]] | [[FakeLag|FakeLag]] | [[EntityControl|EntityControl]] | [[MobOwners|MobOwners]] | [[NbtSizeCounter|NbtSizeCounter]] | [[PotESP|PotESP]] | [[StasisDetector|StasisDetector]] | [[InstantCommand|InstantCommand]] | [[JoinDrop|JoinDrop]] | [[SuperInstaMine|SuperInstaMine]]

@@ -6,6 +6,7 @@
 - Added area selector to control chunk scan coverage around you.
 - Updated natural blocks list to latest versions (including trial chambers)
 - Added HackList count
+- Now uses chunk-area scanning with stronger false-positive filtering.
 
 ---
 

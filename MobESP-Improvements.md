@@ -5,6 +5,7 @@
 - Added box color fill option.
 - Added Shulker projectile ESP
 - Added Wither projectile ESP
+- Added last-attacker tracers and charging creeper tracers.
 
 ![Mob](https://i.imgur.com/1LFR8ll.png)
 

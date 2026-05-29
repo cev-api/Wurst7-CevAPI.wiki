@@ -5,6 +5,7 @@
 - Optional alarms for newly detected chunks (rings, delay, volume, pitch).
 - Can save/load cached chunk detections per server + dimension, with optional auto-reload.
 - Includes one-click chunk cache delete (double-press confirm).
+- Can suppress its overlay while AutoFly chunk-trail mode is running.
 - Note: Nether results are heuristic and can produce false positives/negatives.
 - Inspired by [Trouser-Streak's NewerNewChunks](https://github.com/etianl/Trouser-Streak/blob/main/src/main/java/pwn/noobs/trouserstreak/modules/NewerNewChunks.java)
 

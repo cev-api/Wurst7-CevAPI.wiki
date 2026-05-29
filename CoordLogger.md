@@ -3,6 +3,7 @@
 - Events that are too far away the direction will be given
 - Toggles for various types of events
 - Toggles for debugging and ESP
+- Event logs now carry richer metadata, including scope and direction info.
 
 ---
 

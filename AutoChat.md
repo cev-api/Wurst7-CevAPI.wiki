@@ -14,6 +14,9 @@
   `gpt-4.1`, `gpt-5-mini`, `gpt-4.1-mini`, `gpt-4o-mini`,
   `gpt-4.1-nano`, `gpt-5-nano`.
 - Added DeepSeek support as an additional provider/model option.
+- Models are now filtered by provider, with separate API keys for OpenAI and DeepSeek.
+- DeepSeek-specific reasoning/thinking controls are available when using that provider.
+- Usage tracking can show token and cost totals in the HackList.
 - Generation controls: max tokens, temperature, max output chars.
 - Timing controls: min reply gap, min unsolicited gap, optional queued scheduling for gap-blocked replies, WPM pacing (toggle + words-per-minute), and max concurrent requests.
 - Debug mode can print raw OpenAI request/response JSON in the console.

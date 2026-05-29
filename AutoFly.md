@@ -5,7 +5,11 @@
 - Able to somewhat path around blocks it crashes into either by moving around it or flying above it.
 - Auto lands and turns off flight when complete.
 - Optionally stop on discovery of new or old chunks, portals or specific blocks or mobs.
+- ClickGUI start mode lets you choose between directional, chunk trail, grid, and waypoint starts.
 - Able to fly in a specified grid pattern with optional breadcrumb style pathing.
+- Chunk-trail mode got better corridor following, wall nudging/centering, forward-progress tracking, trail-end abort tuning, and portal stop support.
+- Can suppress NewerNewChunks rendering while chunk mode is active.
+- Old/new chunk transitions now stop more reliably.
 - Optionally turns on Antisocial, AutoEat or AutoLeave whilst enabled and auto turns off when disabled.
 - ClickGUI start mode lets you choose what behavior starts when enabling from UI:
   - Directional (`.autofly`)

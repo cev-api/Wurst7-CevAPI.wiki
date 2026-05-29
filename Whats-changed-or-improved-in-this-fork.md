@@ -72,6 +72,7 @@ Examples:
 - Improved search speed.
 - Added highlight corners (lines) and fill settings (Same as X-Ray).
 - Added anti-ESP detection.
+- Wurst commands and hacks now appear in command suggestions instead of only vanilla commands.
 
 ![Search](https://i.imgur.com/jxcn89u.png)
 
@@ -395,10 +396,10 @@ Examples:
   - Supports logical query operators: `AND`, `OR`, and `NOT`
   - Supports quoted terms for exact multi-word matching
 
+
 ![3 Panel](https://i.imgur.com/AQkofr5.png)
 ![2 Panel](https://i.imgur.com/DJPPuR2.png)
 
----
 
 ---
 

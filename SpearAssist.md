@@ -11,6 +11,7 @@
 - Auto alignment flys you up or down to match the level of your target when AimAssist is enabled
 - Extended AimAssist range (Max 128 Blocks) while using SpearAssist
 - Added AimAssist lock-on whilst using spear
+- Uses kinetic-weapon timing so charge refreshing is more reliable.
 - Spear charging no longer interferes with interactive blocks
 
 ![Spear](https://i.imgur.com/H5cxfDq.png)
