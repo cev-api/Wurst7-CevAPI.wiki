@@ -1,7 +1,10 @@
 ## Unoriginal
 
+## Not Novel
+
 I have taken the following ideas from other clients/mods:
 
+- AdvancedPacketTool
 - XCarryHack
 - WindChargeKey
 - BeaconExploit
