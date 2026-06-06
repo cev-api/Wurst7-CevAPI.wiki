@@ -6,6 +6,8 @@
 - Reconnect to server and immediately send a command, such as /op player
 - Adds mixin buttons to disconnect/kick/ban screens for all cracked/offline servers that have the above functions
 - Added `Show disconnect buttons` setting to control whether OfflineSettings reconnect controls appear on the disconnect screen.
+- Refreshed the offline join/disconnect flow.
+- Updated related presentation around offline status and join handling.
 
 ![Offline](https://i.imgur.com/PfAATSz.png)
 

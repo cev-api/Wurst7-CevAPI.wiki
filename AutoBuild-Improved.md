@@ -7,6 +7,9 @@
 - Adjustable confirmation ticks
 - Shows block count on crosshair
 - Prevents interaction with chests etc
+- Added helper methods to enumerate available template names.
+- Added template selection by name, making scripted or UI-driven template switching easier.
+- Added command plumbing through `AutoBuildCmd`.
 
 ---
 

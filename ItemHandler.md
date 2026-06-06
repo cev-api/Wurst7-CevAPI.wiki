@@ -20,6 +20,7 @@
 - Optionally display enchantments of gear in lieu of the registry name
 - Optionally detect and display armor stands and their associated enchantments
 - Optionally detect crafted entities such as boats/rafts, glow item frames, paintings, and selected minecart variants
+- Can now show owned entities and projectiles.
 
 ![Popup](https://i.imgur.com/VQw20x0.png)
 ![GUI](https://i.imgur.com/oZFLufE.png)

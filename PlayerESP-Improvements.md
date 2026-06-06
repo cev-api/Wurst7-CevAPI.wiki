@@ -16,6 +16,11 @@
 - Supports pop-up alerts for player detection
 - Supports held items/armor detail for player detection
 - Supports Totem Pop alerts in chat
+- Enter/exit chat alerts now include shared detection details instead of just rough coordinates.
+- Detection details describe whether a player was above/below or horizontally away, include distance, and include the detected position.
+- Friend ping markers from the Friends system now render as remote boxes, tracers, and optional labels.
+- Remote friend pings are skipped when the real player is already rendered nearby, preventing duplicate markers.
+- Player enter range webhook payloads now include richer detection context and detailed target equipment.
 
 ![ESP](https://i.imgur.com/ydpYuOm.png)
 

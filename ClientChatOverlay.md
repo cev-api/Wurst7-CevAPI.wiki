@@ -8,6 +8,7 @@
 - Able to adjust font size of chat
 - Can now split into 3 (Wurst, Server, Chat)
 - Can change the color of chat text
+- Added support for clickable component actions inside overlay-rendered chat.
 
 
 ![Split](https://i.imgur.com/ul8BKcP.png)

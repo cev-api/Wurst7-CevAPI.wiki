@@ -17,6 +17,11 @@
 - Toggleable automatic portal logging, logs numerically each portal you enter and matches it in the opposite dimension with the same number.
 - Optional distance based label scaling.
 - Optional dimming or hiding of on-screen waypoints unless looking directly at them.
+- Crosshair line-distance readout for waypoint lines.
+- When you look near a visible waypoint line, the distance is displayed under the crosshair.
+- The readout uses the waypoint color and respects waypoint fade behaviour.
+- Waypoint line targeting uses an angle-to-waypoint calculation instead of a simple boolean check.
+- Friends can create persistent waypoints from received friend pings via `.friends waypoint`.
 
 
 #### Waypoint Commands

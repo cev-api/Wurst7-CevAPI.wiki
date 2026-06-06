@@ -6,6 +6,8 @@
 - Adjustable color, default is purple
 - Optional tracer line with custom thickness
 - Optional sound or chat alerts on detection
+- Can now show who owns the pearl with a fixed tag on stasis chambers and a following tag on thrown pearls.
+- Better information on where the pearl was detected in chat, including the owner.
 
 ![Pearl](https://i.imgur.com/Rng37ws.png)
 

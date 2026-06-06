@@ -5,6 +5,9 @@
 - Toggles AutoReconnect off so you stay gone.
 - Perfect for hiding or protecting yourself while AFK farming.
 - Able to ignore friends.
+- Auto-leave messages now use shared player-detection formatting.
+- Disconnect details include the detected player, your position context, relative direction/distance, and detected coordinates.
+- Command-mode disconnects now mark expected disconnect context so webhook/unexpected-disconnect handling can distinguish deliberate leaves from real problems.
 
 ---
 

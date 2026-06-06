@@ -11,6 +11,9 @@
 - Can now toggle a held items and potion effect status
   - Will show a colored potion bottle representing the color of the other players status effect
   - Will show the durability of main and offhand weapons as either a % or a bar
+- Added a scale slider for the health overlay.
+- Health rendering scales through the shared `EntityHealthRenderer`.
+- Can optionally scale with name tags.
 
 ![Fun](https://i.imgur.com/Pomns4Y.png)
 ![Hearts](https://i.imgur.com/FZ8Z0TK.png)

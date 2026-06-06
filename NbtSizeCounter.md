@@ -8,6 +8,8 @@
  - Continuously scans loaded container block entities in your current chunk
  - Chunk value updates live as data changes
  - In chunk mode, displayed total is chunk-only and should drop to `0 B` when no chunk container data is available
+- Expanded from container NBT/payload counting into broader item/chunk visibility tooling.
+- Can cover dropped-item labels, per-chunk floor-item totals, and packet-size estimates.
 
 Notes:
 - This is a client-side estimate based on data your client actually knows

@@ -106,6 +106,11 @@ Examples:
 - Supports pop-up alerts for player detection
 - Supports held items/armor detail for player detection
 - Supports Totem Pop alerts in chat
+- Enter/exit chat alerts now include shared detection details instead of just rough coordinates.
+- Detection details describe whether a player was above/below or horizontally away, include distance, and include the detected position.
+- Friend ping markers from the Friends system now render as remote boxes, tracers, and optional labels.
+- Remote friend pings are skipped when the real player is already rendered nearby.
+- Player enter range webhook payloads now include richer detection context and detailed target equipment.
 
 ![ESP](https://i.imgur.com/ydpYuOm.png)
 
@@ -134,6 +139,9 @@ Examples:
 - Added area selector to control chunk scan coverage around you.
 - Updated natural blocks list to latest versions (including trial chambers)
 - Added HackList count
+- Now uses chunk-area scanning with stronger false-positive filtering.
+- Improved natural-block filtering.
+- Added sticky anchoring and more adaptive tracer rendering.
 
 ### MobESP Improvements
 - Added rainbow/fixed color options for boxes/lines.  
@@ -142,6 +150,7 @@ Examples:
 - Added box color fill option.
 - Added Shulker projectile ESP
 - Added Wither projectile ESP
+- Added last-attacker tracers and charging creeper tracers.
 
 ![Mob](https://i.imgur.com/1LFR8ll.png)
 
@@ -218,7 +227,8 @@ Examples:
 - Allowed new maximum 128 block range 
 
 ### HealthTags Improved
-- Now optionally uses the same hearts as the new MobHealth hack
+- Now optionally uses the same hearts as the new MobHealth hack.
+- No longer renders on your own player.
 
 ### HandNoClip Improved
 - Displays a red X on the crosshair when block placement or interaction is blocked while the hack is enabled.
@@ -250,6 +260,9 @@ Examples:
 - Adjustable confirmation ticks
 - Shows block count on crosshair
 - Prevents interaction with chests etc
+- Added helper methods to enumerate available template names.
+- Added template selection by name, making scripted or UI-driven template switching easier.
+- Added command plumbing through `AutoBuildCmd`.
 
 ### SpeedHack Improved
 - Added 4 tunable settings (max speed, ground accel, air accel, sideways damping) instead of hardcoded values.
@@ -400,8 +413,26 @@ Examples:
 ![3 Panel](https://i.imgur.com/AQkofr5.png)
 ![2 Panel](https://i.imgur.com/DJPPuR2.png)
 
+### Friends
+- Completely revamped from a simple name list into a coordination/tracking feature.
+- Friend join alerts when friends join your current server or are already online.
+- Encrypted friend pings that whisper compact coordinate payloads to online friends.
+- Manual `.friends ping` to all online friends or `.friends ping <name>` for a specific friend.
+- Auto ping periodically shares encrypted coordinates with online friends on the same server.
+- Shared ping password setting used to encrypt/decrypt friend location pings.
+- Two-way communication so a manual ping can automatically receive one reply ping without chaining forever.
+- Received pings are hidden from normal chat routing so raw transport messages do not clutter chat.
+- Displays decrypted ping summaries with friend name, coordinates, dimension, and distance.
+- Clickable `[Add waypoint]` actions to convert ping locations into Waypoints.
+- `.friends waypoint <friend> <x> <y> <z> <dim>` command for manual waypoint creation.
+- PlayerESP can render remote friend ping markers even when the friend is not physically loaded nearby.
+- Friend ping markers support configurable ESP timeout, box color, tracer color, tracer thickness, label scale, and distance labels.
+- Friend List setting/editor UI for managing friends from ClickGUI/AltGUI-style settings screens.
+- Friend name checks are case-insensitive and can reload from disk if the in-memory list is empty.
+- The friend file loader is more tolerant of older/plain text-ish friend list data.
+
 
 ---
 
 Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
-Children: [[ChestESP|ChestESP]] | [[ItemESP (Expanded)|ItemESP-Expanded]] | [[List UI (Search, MobSearch, ItemESP, Xray etc) Improvements|List-UI-Search-MobSearch-ItemESP-Xray-etc-Improvements]] | [[ClickGUI Improvements|ClickGUI-Improvements]] | [[Search Improvements|Search-Improvements]] | [[X-Ray Improvements|X-Ray-Improvements]] | [[PlayerESP Improvements|PlayerESP-Improvements]] | [[TriggerBot Improvements|TriggerBot-Improvements]] | [[Nuker Improvements|Nuker-Improvements]] | [[AutoSteal Improvements|AutoSteal-Improvements]] | [[BaseFinder Improvements|BaseFinder-Improvements]] | [[MobESP Improvements|MobESP-Improvements]] | [[Portal ESP Improvement|Portal-ESP-Improvement]] | [[Flight Improvement|Flight-Improvement]] | [[Larger Scan Radius|Larger-Scan-Radius]] | [[Above Ground/ESP Y Limit (New ESP Option)|Above-GroundESP-Y-Limit-New-ESP-Option]] | [[Sticky Area (New ESP Option)|Sticky-Area-New-ESP-Option]] | [[TooManyHax Improved|TooManyHax-Improved]] | [[Panic Improved|Panic-Improved]] | [[Scaffold Walk Improved|Scaffold-Walk-Improved]] | [[AutoLibrarian Improved|AutoLibrarian-Improved]] | [[NoSlowDown Improved|NoSlowDown-Improved]] | [[TrueSight Improved|TrueSight-Improved]] | [[AutoSign Improved|AutoSign-Improved]] | [[AimAssist Improved|AimAssist-Improved]] | [[HealthTags Improved|HealthTags-Improved]] | [[HandNoClip Improved|HandNoClip-Improved]] | [[Keybind Manager Improved|Keybind-Manager-Improved]] | [[Alt Manager Improved|Alt-Manager-Improved]] | [[FreeCam Improved|FreeCam-Improved]] | [[AutoBuild Improved|AutoBuild-Improved]] | [[SpeedHack Improved|SpeedHack-Improved]] | [[MaceDMG Improved|MaceDMG-Improved]] | [[Jesus Improved|Jesus-Improved]] | [[Slider Override|Slider-Override]] | [[Wurst Options|Wurst-Options]] | [[Wurst Options Menu Mixin|Wurst-Options-Menu-Mixin]] | [[Connection Log Overlay|Connection-Log-Overlay]] | [[Unsafe Chat Toast|Unsafe-Chat-Toast]] | [[NoChatReports|NoChatReports]] | [[Removed Wurst Logo|Removed-Wurst-Logo]] | [[Replace Taco with Neco|Replace-Taco-with-Neco]] | [[Stability|Stability]] | [[Shader-Safe Mode|Shader-Safe-Mode]] | [[Performance Improvements|Performance-Improvements]] | [[Global ESP Render Modes|Global-ESP-Render-Modes]] | [[Global Toggle|Global-Toggle]] | [[Easier/Quicker ESP Commands|EasierQuicker-ESP-Commands]] | [[Server Finder Improved|ServerFinder]] | [[Multiplayer Screen Improved|MultiplayerScreen-Improved]]
+Children: [[ChestESP|ChestESP]] | [[ItemESP (Expanded)|ItemESP-Expanded]] | [[List UI (Search, MobSearch, ItemESP, Xray etc) Improvements|List-UI-Search-MobSearch-ItemESP-Xray-etc-Improvements]] | [[ClickGUI Improvements|ClickGUI-Improvements]] | [[Search Improvements|Search-Improvements]] | [[X-Ray Improvements|X-Ray-Improvements]] | [[PlayerESP Improvements|PlayerESP-Improvements]] | [[TriggerBot Improvements|TriggerBot-Improvements]] | [[Nuker Improvements|Nuker-Improvements]] | [[AutoSteal Improvements|AutoSteal-Improvements]] | [[BaseFinder Improvements|BaseFinder-Improvements]] | [[MobESP Improvements|MobESP-Improvements]] | [[Portal ESP Improvement|Portal-ESP-Improvement]] | [[Flight Improvement|Flight-Improvement]] | [[Larger Scan Radius|Larger-Scan-Radius]] | [[Above Ground/ESP Y Limit (New ESP Option)|Above-GroundESP-Y-Limit-New-ESP-Option]] | [[Sticky Area (New ESP Option)|Sticky-Area-New-ESP-Option]] | [[TooManyHax Improved|TooManyHax-Improved]] | [[Panic Improved|Panic-Improved]] | [[Scaffold Walk Improved|Scaffold-Walk-Improved]] | [[AutoLibrarian Improved|AutoLibrarian-Improved]] | [[NoSlowDown Improved|NoSlowDown-Improved]] | [[TrueSight Improved|TrueSight-Improved]] | [[AutoSign Improved|AutoSign-Improved]] | [[AimAssist Improved|AimAssist-Improved]] | [[HealthTags Improved|HealthTags-Improved]] | [[HandNoClip Improved|HandNoClip-Improved]] | [[Keybind Manager Improved|Keybind-Manager-Improved]] | [[Alt Manager Improved|Alt-Manager-Improved]] | [[FreeCam Improved|FreeCam-Improved]] | [[AutoBuild Improved|AutoBuild-Improved]] | [[SpeedHack Improved|SpeedHack-Improved]] | [[MaceDMG Improved|MaceDMG-Improved]] | [[Jesus Improved|Jesus-Improved]] | [[Slider Override|Slider-Override]] | [[Wurst Options|Wurst-Options]] | [[Wurst Options Menu Mixin|Wurst-Options-Menu-Mixin]] | [[Connection Log Overlay|Connection-Log-Overlay]] | [[Unsafe Chat Toast|Unsafe-Chat-Toast]] | [[NoChatReports|NoChatReports]] | [[Removed Wurst Logo|Removed-Wurst-Logo]] | [[Replace Taco with Neco|Replace-Taco-with-Neco]] | [[Stability|Stability]] | [[Shader-Safe Mode|Shader-Safe-Mode]] | [[Performance Improvements|Performance-Improvements]] | [[Global ESP Render Modes|Global-ESP-Render-Modes]] | [[Global Toggle|Global-Toggle]] | [[Easier/Quicker ESP Commands|EasierQuicker-ESP-Commands]] | [[Server Finder Improved|ServerFinder]] | [[Multiplayer Screen Improved|MultiplayerScreen-Improved]] | [[Friends|Friends]]

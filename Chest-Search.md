@@ -14,6 +14,8 @@
 - Adjustable font size
 - Highlight open chests with X or an alternative color
 - Option to remove tracers for opened chests
+- Refined chest database/search behaviour and GUI integration.
+- Slot highlighting path works with newer inventory/search tooling.
 
 ![ChestSearch](https://i.imgur.com/OXuVeF5.png)
 

@@ -9,6 +9,8 @@
   - `.minecraft/wurst/staff/global.txt`
   - `.minecraft/wurst/staff/<server>.txt`
   - One name per line (`#` comments supported, case-insensitive matching).
+- Can also monitor visible player entities that are missing from the tab list.
+- Better distinguishes actual tab/spectator changes from noisy entity state.
 
 ---
 

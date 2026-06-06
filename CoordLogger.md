@@ -4,6 +4,7 @@
 - Toggles for various types of events
 - Toggles for debugging and ESP
 - Event logs now carry richer metadata, including scope and direction info.
+- Updated alongside the newer friend/waypoint and inventory/search workflows.
 
 ---
 

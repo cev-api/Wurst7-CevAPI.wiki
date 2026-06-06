@@ -6,6 +6,8 @@
 - Keybind works even with GUIs open (chests, portals, etc.).
 - Queue count displayed in HackList.
 - Optional crosshair status text showing queue totals, active mode, and time-left estimate.
+- Added an on-screen status overlay.
+- Overlay shows queue size, direction mode, remaining delay time, and separate S2C/C2S breakdowns.
 
 ---
 

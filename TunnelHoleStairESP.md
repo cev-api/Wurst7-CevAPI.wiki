@@ -17,6 +17,7 @@
   - `Refresh interval` = periodic full re-queue of in-range chunks to refresh stale detections
   - `Adaptive movement scan` = automatically tightens scan area and increases near-priority throughput while moving/flying
   - `Nearby priority radius` = always prioritizes chunk scans near your current position
+  - `Adaptive movement scan` = automatically tightens scan area and increases near-priority throughput while moving/flying
   - Scan order prioritizes top-down passes to surface detections sooner
 - Accuracy controls:
   - `Air only` for stricter shape detection

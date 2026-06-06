@@ -14,6 +14,7 @@ Highlights dropped, equipped, and framed items with powerful filters and customi
 - Entity ignore: Can ignore other players, armor stands etc
 - Detects XP Orbs and allows for different coloring or disabling entirely.
 - Can draw item icons and stack counts above dropped items, including aggregated far-away stacks.
+- Can draw item icons and stack counts above dropped items, including aggregated far-away stacks.
 - ItemTags integration: supports showing item label/count style overlays for tracked dropped items, with special-item filters and styling inherited from ItemESP settings.
 
 Examples:  
