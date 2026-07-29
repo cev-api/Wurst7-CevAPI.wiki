@@ -14,6 +14,8 @@
   - `Advanced Packet Tools`, `Hack Debugger`, `Blocked Hacks Editor`
   - `Panic Disable/Restore`, `Reload Wurst`, `Open Wurst Folder`
 - Added fork navigation links (CevAPI/NiceWurst GitHub, CevAPI Discord) while keeping core Wurst links and changelog access.
+- Added a visual keyboard and keybind manager with key occupancy, conflict handling, search, and configurable layouts.
+- Updated related settings screens, hack-toggle rendering, and navigation behavior.
 
 ![Wurst Options Menu Mixin](https://i.imgur.com/Rgp4Xjq.png)
 

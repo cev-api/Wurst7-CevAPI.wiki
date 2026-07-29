@@ -8,6 +8,9 @@
 - Setting toggles are key bindable
 - Optional ```Show Unknown Packets``` feature to allow ```class_####``` packets
 - Inspired by [HelixCraft's Packet Logger](https://github.com/HelixCraft/Fabric-Packet-Logger)
+- Map-item packet dumps now include map ID, scale, lock state, decorations, colour patches, and complete map colour buffers.
+- Verbose monitoring records chat input and output separately as CHAT-C2S and CHAT-S2C events, including source, message, command classification, and chat kind.
+- PacketFirewall and PacketTools now support connection-level packet and chat monitoring while preserving the verbose-monitoring gate.
 
 ![PacketTool](https://i.imgur.com/kBEhpuO.png)
 

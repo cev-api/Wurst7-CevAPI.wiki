@@ -14,5 +14,7 @@
 - Discord webhook messages include better position context rather than only a raw coordinate/distance pair.
 - Expected disconnects from AutoLeave/Antisocial are filtered so deliberate safety leaves do not look like unexpected disconnects.
 - Designed for automation players who are legitimately AFK or are running MC externally in a niche configuration and need game updates.
+- Added alerts for shulkers, double chests, Ender Chests, StasisDetector results, named entities and items, and named blocks.
+- Added per-alert toggles and world-detection deduplication.
 
 Parent: [[What's new in this fork?|Whats-new-in-this-fork]]

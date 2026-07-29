@@ -118,6 +118,8 @@
 - Toggleable automatic portal logging, logs numerically each portal you enter and matches it in the opposite dimension with the same number.
 - Optional distance based label scaling.
 - Optional dimming or hiding of on-screen waypoints unless looking directly at them.
+- Added VoxelMap and Xaero waypoint import and export from the waypoint manager.
+- Supports duplicate detection, dimension mapping, colors, icons, visibility, beacon settings, and world-specific files.
 
 
 #### Waypoint Commands
@@ -734,6 +736,9 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 - Setting toggles are key bindable
 - Optional ```Show Unknown Packets``` feature to allow ```class_####``` packets
 - Inspired by [HelixCraft's Packet Logger](https://github.com/HelixCraft/Fabric-Packet-Logger)
+- Map-item packet dumps now include map ID, scale, lock state, decorations, colour patches, and complete map colour buffers.
+- Verbose monitoring records chat input and output separately as CHAT-C2S and CHAT-S2C events, including source, message, command classification, and chat kind.
+- PacketFirewall and PacketTools now support connection-level packet and chat monitoring while preserving the verbose-monitoring gate.
 
 ![PacketTool](https://i.imgur.com/kBEhpuO.png)
 
@@ -1021,6 +1026,8 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
   - Unexpected Disconnect
 - Supports mention aliases, NPC filtering, travel-distance throttling for chunk alerts, and optional chat feedback when webhook delivery fails.
 - Designed for automation players who are legitimately AFK or are running MC externally in a niche configuration and need game updates.
+- Added alerts for shulkers, double chests, Ender Chests, StasisDetector results, named entities and items, and named blocks.
+- Added per-alert toggles and world-detection deduplication.
 
 ### OppStats
 - Tracks players per server and writes persistent profiles to `wurst/oppstats/<server>.json`.
@@ -1189,7 +1196,73 @@ Notes:
 - Adds an ownership label to thrown entities such as arrows, tridents, and potions.
 - Shows who threw or shot the projectile above the entity.
 
+### Owner Resolver and PearlESP Improvements
+- Added shared owner-name and UUID resolution for projectiles, tamed mobs, horses, and item-handler data.
+- Improved PearlESP owner identification and rendering, with better tracking of pearls from players and other entities.
+- ProjectileOwner was later removed after its ownership display was folded into the shared resolver and related features.
+
+### RemoteEnderChest
+- Opens remote Ender Chests and other supported container-like blocks without requiring a physical chest nearby.
+- Supports configurable interaction keys, container-size safety checks, blocked-container warnings, and AutoTotem refill integration.
+
+### PearlDrop
+- Automatically drops ender pearls into suitable stasis-chamber locations.
+- Supports chamber detection, placement and timing controls, dimension handling, and optional waypoint-aware behavior.
+
+### EntityCount
+- Displays entity counts per chunk with labels, threshold filtering, and optional highlighting.
+- Supports persistent threshold detection, separate villager, mob, animal, farmable-animal, and custom-entity filters, chunk tracers, chat alerts, and sound alerts.
+- Cleans up unloaded or ghost entities so they cannot trigger false labels, alerts, or AutoFly stops.
+
+### UseItemSpam
+- Repeatedly uses selected item types with configurable delays and modes.
+- Supports item filtering, hand selection, click/use behavior, and safety controls for inventory and container screens.
+
+### DamageESP
+- Displays packet-backed floating damage numbers and aggregates rapid attack bursts.
+- Supports configurable popups, colors, fade behavior, three-second attack-burst summaries, and optional chat summaries.
+
+### Untouchable
+- Helps avoid dangerous entities and projectiles by pausing on sneak or left-Ctrl and filtering configured threats.
+- Supports charging-creeper filtering, arrow and crystal avoidance, armed-radius handling, and configurable target-box rendering.
+
+### InventorySorter
+- Sorts and stacks items in containers or the player inventory.
+- Supports optional hotbar inclusion and configurable sort-button placement.
+
+### Shader Backgrounds
+- Added Shadertoy-powered title and menu backgrounds with custom shaders, presets, multi-realm modes, and an XRay-style mode.
+- Added a default shader-background preset and fixed shader-background behavior.
+
+### SimulationSonar
+- Detects unexplained simulation activity in distant chunks that may indicate nearby player activity.
+- Scores activity from entities, fluids, block updates, fire, lightning, random ticks, and falling blocks.
+- Includes confidence thresholds, chunk markers, chat alerts, expiry and cooldown handling, and suppression for local movement, teleports, recently loaded chunks, and visible players.
+
+### AutoClicker
+- Automatically simulates configurable mouse clicks and integrates with keybind processing and input simulation.
+- Supports configurable click rates, activation controls, and separate interaction behavior.
+
+### AutoLoot
+- Automatically upgrades armor and equipment from valuable dropped items and optionally from opened chests and shulker boxes.
+- Supports always-on or post-player-kill modes, movement toward loot, named-item protection, range, and action-delay controls.
+
+### ShearAura
+- Automatically shears configured entities and removes configurable equipment such as wolf armor, llama carpets, harnesses, saddles, and horse armor.
+- Supports range, hand and inventory item selection, per-entity controls, and target-box rendering.
+
+### AntiBreak
+- Prevents tools and other damageable items from being used below a configurable durability threshold.
+- Coordinates with AutoTool and SpeedNuker to avoid breaking the last usable tool.
+
+### Proxy Support and Microsoft Login
+- Added persistent HTTP and SOCKS5 proxy management for multiplayer connections.
+- Supports authenticated proxies, import, testing, selection, disabling, removal, and direct-connection fallback.
+- Added Microsoft cookie-based login using Netscape cookie exports, verification, and refresh-token extraction.
+- Added token credential validation, credential-type and last-validation tracking, token export improvements, and optional proxy use during token checks.
+
+
 ---
 
-Parent: [[Wurst Client v7.53.1 (MC26.1.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
-Children: [[New GUI (AltGUI)|New-GUI-AltGUI]] | [[New GUI (XPGUI)|XPGUI]] | [[MobSearch|MobSearch]] | [[BedESP|BedESP]] | [[SignESP|SignESP]] | [[WorkstationESP|WorkstationESP]] | [[RedstoneESP|RedstoneESP]] | [[TridentESP|TridentESP]] | [[LavaWaterESP|LavaWaterESP]] | [[Waypoints|Waypoints]] | [[Chest Search|Chest-Search]] | [[Breadcrumbs|Breadcrumbs]] | [[LogoutSpots|LogoutSpots]] | [[AutoDisenchant|AutoDisenchant]] | [[SignFramePassThrough|SignFramePassThrough]] | [[Location on Disconnect|Location-on-Disconnect]] | [[Antisocial|Antisocial]] | [[Anti-Fingerprint|Anti-Fingerprint]] | [[Cheat Detect|Cheat-Detect]] | [[SurfaceXRay|SurfaceXRay]] | [[AntiDrop|AntiDrop]] | [[EnchantmentHandler|EnchantmentHandler]] | [[SafeTP|SafeTP]] | [[AutoMace|AutoMace]] | [[WindChargeKey|WindChargeKey]] | [[XCarryHack|XCarryHack]] | [[BeaconExploit|BeaconExploit]] | [[TrialSpawnerESP|TrialSpawnerESP]] | [[QuickShulker|QuickShulker]] | [[AutoTrader|AutoTrader]] | [[AntiBlast|AntiBlast]] | [[ItemHandler|ItemHandler]] | [[TargetPlace|TargetPlace]] | [[OfflineSettings|OfflineSettings]] | [[CoordLogger|CoordLogger]] | [[SeedMapperHelper|SeedMapperHelper]] | [[LootSearch|LootSearch]] | [[SpearAssist|SpearAssist]] | [[Custom Command Prefixes|Custom-Command-Prefixes]] | [[Outreach|Outreach]] | [[PearlESP|PearlESP]] | [[Preset Manager|Preset-Manager]] | [[Anticheat Detector|Anticheat-Detector]] | [[Livestream Detector|Livestream-Detector]] | [[Packet Delay|Packet-Delay]] | [[Packet Rate (Limiter)|Packet-Rate-Limiter]] | [[AirWalk|AirWalk]] | [[AntiVoid|AntiVoid]] | [[ElytraFlight|ElytraFlight]] | [[WardenESP|WardenESP]] | [[MeasurementESP|MeasurementESP]] | [[ChorusFruit|ChorusFruit]] | [[UI-Utils|UI-Utils]] | [[Towny|Towny]] | [[InfiniteReach|InfiniteReach]] | [[BedrockEscape|BedrockEscape]] | [[SusNoMore|SusNoMore]] | [[SpawnRadius|SpawnRadius]] | [[Durability HUD|Durability-HUD]] | [[DamageDetect|DamageDetect]] | [[Teleport|Teleport]] | [[LootRunner|LootRunner]] | [[KickForensics|KickForensics]] | [[PacketFirewall|PacketFirewall]] | [[HideWurst|HideWurst]] | [[AutoFly|AutoFly]] | [[BundleDupe|BundleDupe]] | [[BookBot|BookBot]] | [[SilkOnly|SilkOnly]] | [[MobHealth|MobHealth]] | [[GameStats|GameStats]] | [[AdvancedPacketTool|AdvancedPacketTool]] | [[NewerNewChunks|NewerNewChunks]] | [[ClientChatOverlay|ClientChatOverlay]] | [[AutoChat|AutoChat]] | [[Mention|Mention]] | [[Force Allow Chats|Force-Allow-Chats]] | [[MusicAura|MusicAura]] | [[ElytraInfo|ElytraInfo]] | [[NoPlayerChat|NoPlayerChat]] | [[CommandScanner|CommandScanner]] | [[Performance Overlay (Per-Hack Profiler)|Performance-Overlay-Per-Hack-Profiler]] | [[PearlIntercept|PearlIntercept]] | [[PlayerSonar|PlayerSonar]] | [[TunnelHoleStairESP|TunnelHoleStairESP]] | [[Mapa (Minimap/ESP Combo)|Mapa-MinimapESP-Combo]] | [[MiningEvidence|MiningEvidence]] | [[SpectatorMonitor|SpectatorMonitor]] | [[BedrockStash|BedrockStash]] | [[Discord Rich Presence|Discord-Rich-Presence]] | [[Friend/Donator Capes|Friend-and-Donator-Capes]] | [[BedBreakAura|BedBreakAura]] | [[ShieldSwing|ShieldSwing]] | [[PlaceNBreak|PlaceNBreak]] | [[BarrierESP|BarrierESP]] | [[RenderAdjust|RenderAdjust]] | [[ViewModel|ViewModel]] | [[WebhookAlerts|WebhookAlerts]] | [[OppStats|OppStats]] | [[NecoMode|NecoMode]] | [[RoofESP|RoofESP]] | [[HideModMenu|HideModMenu]] | [[AntiProjectile|AntiProjectile]] | [[Backtrack|Backtrack]] | [[FakeLag|FakeLag]] | [[EntityControl|EntityControl]] | [[MobOwners|MobOwners]] | [[NbtSizeCounter|NbtSizeCounter]] | [[PotESP|PotESP]] | [[StasisDetector|StasisDetector]] | [[InstantCommand|InstantCommand]] | [[JoinDrop|JoinDrop]] | [[SuperInstaMine|SuperInstaMine]] | [[AttributeSwap|AttributeSwap]] | [[FunCreepers|FunCreepers]] | [[NbtFilter|NbtFilter]] | [[NoGoZone|NoGoZone]] | [[SkyBuildESP|SkyBuildESP]] | [[SourceFill|SourceFill]] | [[ProjectileOwner|ProjectileOwner]]
+Parent: [[Wurst Client v7.54 (MC26.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
+Children: [[New GUI (AltGUI)|New-GUI-AltGUI]] | [[New GUI (XPGUI)|XPGUI]] | [[MobSearch|MobSearch]] | [[BedESP|BedESP]] | [[SignESP|SignESP]] | [[WorkstationESP|WorkstationESP]] | [[RedstoneESP|RedstoneESP]] | [[TridentESP|TridentESP]] | [[LavaWaterESP|LavaWaterESP]] | [[Waypoints|Waypoints]] | [[Chest Search|Chest-Search]] | [[Breadcrumbs|Breadcrumbs]] | [[LogoutSpots|LogoutSpots]] | [[AutoDisenchant|AutoDisenchant]] | [[SignFramePassThrough|SignFramePassThrough]] | [[Location on Disconnect|Location-on-Disconnect]] | [[Antisocial|Antisocial]] | [[Anti-Fingerprint|Anti-Fingerprint]] | [[Cheat Detect|Cheat-Detect]] | [[SurfaceXRay|SurfaceXRay]] | [[AntiDrop|AntiDrop]] | [[EnchantmentHandler|EnchantmentHandler]] | [[SafeTP|SafeTP]] | [[AutoMace|AutoMace]] | [[WindChargeKey|WindChargeKey]] | [[XCarryHack|XCarryHack]] | [[BeaconExploit|BeaconExploit]] | [[TrialSpawnerESP|TrialSpawnerESP]] | [[QuickShulker|QuickShulker]] | [[AutoTrader|AutoTrader]] | [[AntiBlast|AntiBlast]] | [[ItemHandler|ItemHandler]] | [[TargetPlace|TargetPlace]] | [[OfflineSettings|OfflineSettings]] | [[CoordLogger|CoordLogger]] | [[SeedMapperHelper|SeedMapperHelper]] | [[LootSearch|LootSearch]] | [[SpearAssist|SpearAssist]] | [[Custom Command Prefixes|Custom-Command-Prefixes]] | [[Outreach|Outreach]] | [[PearlESP|PearlESP]] | [[Preset Manager|Preset-Manager]] | [[Anticheat Detector|Anticheat-Detector]] | [[Livestream Detector|Livestream-Detector]] | [[Packet Delay|Packet-Delay]] | [[Packet Rate (Limiter)|Packet-Rate-Limiter]] | [[AirWalk|AirWalk]] | [[AntiVoid|AntiVoid]] | [[ElytraFlight|ElytraFlight]] | [[WardenESP|WardenESP]] | [[MeasurementESP|MeasurementESP]] | [[ChorusFruit|ChorusFruit]] | [[UI-Utils|UI-Utils]] | [[Towny|Towny]] | [[InfiniteReach|InfiniteReach]] | [[BedrockEscape|BedrockEscape]] | [[SusNoMore|SusNoMore]] | [[SpawnRadius|SpawnRadius]] | [[Durability HUD|Durability-HUD]] | [[DamageDetect|DamageDetect]] | [[Teleport|Teleport]] | [[LootRunner|LootRunner]] | [[KickForensics|KickForensics]] | [[PacketFirewall|PacketFirewall]] | [[HideWurst|HideWurst]] | [[AutoFly|AutoFly]] | [[BundleDupe|BundleDupe]] | [[BookBot|BookBot]] | [[SilkOnly|SilkOnly]] | [[MobHealth|MobHealth]] | [[GameStats|GameStats]] | [[AdvancedPacketTool|AdvancedPacketTool]] | [[NewerNewChunks|NewerNewChunks]] | [[ClientChatOverlay|ClientChatOverlay]] | [[AutoChat|AutoChat]] | [[Mention|Mention]] | [[Force Allow Chats|Force-Allow-Chats]] | [[MusicAura|MusicAura]] | [[ElytraInfo|ElytraInfo]] | [[NoPlayerChat|NoPlayerChat]] | [[CommandScanner|CommandScanner]] | [[Performance Overlay (Per-Hack Profiler)|Performance-Overlay-Per-Hack-Profiler]] | [[PearlIntercept|PearlIntercept]] | [[PlayerSonar|PlayerSonar]] | [[TunnelHoleStairESP|TunnelHoleStairESP]] | [[Mapa (Minimap/ESP Combo)|Mapa-MinimapESP-Combo]] | [[MiningEvidence|MiningEvidence]] | [[SpectatorMonitor|SpectatorMonitor]] | [[BedrockStash|BedrockStash]] | [[Discord Rich Presence|Discord-Rich-Presence]] | [[Friend/Donator Capes|Friend-and-Donator-Capes]] | [[BedBreakAura|BedBreakAura]] | [[ShieldSwing|ShieldSwing]] | [[PlaceNBreak|PlaceNBreak]] | [[BarrierESP|BarrierESP]] | [[RenderAdjust|RenderAdjust]] | [[ViewModel|ViewModel]] | [[WebhookAlerts|WebhookAlerts]] | [[StaffMonitor|StaffMonitor]] | [[OppStats|OppStats]] | [[NecoMode|NecoMode]] | [[RoofESP|RoofESP]] | [[HideModMenu|HideModMenu]] | [[AntiProjectile|AntiProjectile]] | [[Backtrack|Backtrack]] | [[FakeLag|FakeLag]] | [[EntityControl|EntityControl]] | [[MobOwners|MobOwners]] | [[NbtSizeCounter|NbtSizeCounter]] | [[PotESP|PotESP]] | [[StasisDetector|StasisDetector]] | [[InstantCommand|InstantCommand]] | [[JoinDrop|JoinDrop]] | [[SuperInstaMine|SuperInstaMine]] | [[AttributeSwap|AttributeSwap]] | [[FunCreepers|FunCreepers]] | [[NbtFilter|NbtFilter]] | [[NoGoZone|NoGoZone]] | [[SkyBuildESP|SkyBuildESP]] | [[SourceFill|SourceFill]] | [[ProjectileOwner|ProjectileOwner]] | [[Owner Resolver and PearlESP Improvements|Owner-Resolver-and-PearlESP-Improvements]] | [[RemoteEnderChest|RemoteEnderChest]] | [[PearlDrop|PearlDrop]] | [[EntityCount|EntityCount]] | [[UseItemSpam|UseItemSpam]] | [[DamageESP|DamageESP]] | [[Untouchable|Untouchable]] | [[Shader Backgrounds|Shader-Backgrounds]] | [[InventorySorter|InventorySorter]] | [[SimulationSonar|SimulationSonar]] | [[AutoClicker|AutoClicker]] | [[AutoLoot|AutoLoot]] | [[ShearAura|ShearAura]] | [[AntiBreak|AntiBreak]] | [[Proxy Support and Microsoft Login|Proxy-Support-and-Microsoft-Login]]

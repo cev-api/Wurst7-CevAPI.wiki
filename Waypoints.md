@@ -13,6 +13,8 @@
 - Constant-size labels and optional tracers.  
 - Stored per world/server under `wurst/waypoints/<worldId>.json`.  
 - Xaero's Minimap integration, allows exporting and importing of waypoint data (disconnect & reconnect to update).
+- VoxelMap and Xaero waypoint import and export from the waypoint manager.
+- Supports duplicate detection, dimension mapping, colors, icons, visibility, beacon settings, and world-specific files.
 - Adjustable Tri-state Beacon Mode on waypoints (On/Off/ESP) that matches the waypoint's color.
 - Toggleable automatic portal logging, logs numerically each portal you enter and matches it in the opposite dimension with the same number.
 - Optional distance based label scaling.
