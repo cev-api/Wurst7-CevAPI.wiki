@@ -1,5 +1,19 @@
 ## What's changed or improved in this fork?
 
+### Changes by category
+- [[Blocks|Features-Blocks]]: [[Nuker Improvements|Nuker-Improvements]], [[AutoBuild Improved|AutoBuild-Improved]], [[Scaffold Walk Improved|Scaffold-Walk-Improved]], and [[HandNoClip Improved|HandNoClip-Improved]]
+- [[Movement|Features-Movement]]: [[Flight Improvement|Flight-Improvement]], [[SpeedHack Improved|SpeedHack-Improved]], [[Jesus Improved|Jesus-Improved]], and [[NoSlowDown Improved|NoSlowDown-Improved]]
+- [[Combat|Features-Combat]]: [[AimAssist Improved|AimAssist-Improved]], [[MaceDMG Improved|MaceDMG-Improved]], and [[TriggerBot Improvements|TriggerBot-Improvements]]
+- [[Render|Features-Render]]: [[ChestESP|ChestESP]], [[ItemESP (Expanded)|ItemESP-Expanded]], [[PlayerESP Improvements|PlayerESP-Improvements]], [[MobESP Improvements|MobESP-Improvements]], and [[X-Ray Improvements|X-Ray-Improvements]]
+- [[Intel|Features-Intel]]: [[BaseFinder Improvements|BaseFinder-Improvements]]
+- [[Tools|Features-Tools]]: [[AdvancedPacketTool|AdvancedPacketTool]], [[Performance Improvements|Performance-Improvements]], [[Server Finder Improved|ServerFinder]], and [[UI-Utils|UI-Utils]]
+- [[Chat|Features-Chat]]: [[NoChatReports|NoChatReports]] and [[Unsafe Chat Toast|Unsafe-Chat-Toast]]
+- [[Items|Features-Items]]: [[AutoSteal Improvements|AutoSteal-Improvements]], [[QuickShulker|QuickShulker]], and [[EnchantmentHandler|EnchantmentHandler]]
+- [[Other|Features-Other]]: [[TooManyHax Improved|TooManyHax-Improved]], [[Panic Improved|Panic-Improved]], [[Global Toggle|Global-Toggle]], and [[Friends|Friends]]
+- [[Interface|Interface]]: [[ClickGUI Improvements|ClickGUI-Improvements]], [[Wurst Options|Wurst-Options]], and [[Alt Manager Improved|Alt-Manager-Improved]]
+
+## Detailed change notes
+
 ### ChestESP
 - Added sticky area mode which makes the scan anchored instead of re-centering when you move
 - Added ESP Y limit
@@ -431,8 +445,18 @@ Examples:
 - Friend name checks are case-insensitive and can reload from disk if the in-memory list is empty.
 - The friend file loader is more tolerant of older/plain text-ish friend list data.
 
+### Follow-up changes
+- ESP tracer rendering can now select the nearest target and avoids view-bobbing distortion across the supported ESP hacks.
+- AutoFly, AntiVoid, NoFall, Flight, AutoBuild, AutoClicker, Search, QuickShulker, SignESP, TrialSpawnerESP, LootSorter, and MaceDMG received follow-up fixes and reliability improvements.
+- StaffMonitor now detects vanish transitions and can use player/NPC filters; CommandScanner, SeedMapperHelper, ServerIntel, and UI-Utils received updated plugin and command scanning behavior.
+- Packet logging and disconnect diagnostics were expanded for AdvancedPacketTool, PacketFirewall, and connection-related screens.
+- Custom builds can select hacks, commands, features, Wurst Options, icons, shaders, and defaults while hiding empty categories and preserving the normal build identity.
+- AltGUI and the classic ClickGUI received UI fixes, safer layout handling, independent search behavior, and improved scrolling/input handling.
+- OfflineSettings, FreeCam, RemoteView, NoGoZone, ClientChatOverlay, AntiCheatDetect, InventorySorter, and AltManager received targeted fixes and usability updates.
+
 
 ---
 
-Parent: [[Wurst Client v7.54 (MC26.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
+Parent: [[Wurst Client v7.55.1 (MC26.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]
 Children: [[ChestESP|ChestESP]] | [[ItemESP (Expanded)|ItemESP-Expanded]] | [[List UI (Search, MobSearch, ItemESP, Xray etc) Improvements|List-UI-Search-MobSearch-ItemESP-Xray-etc-Improvements]] | [[ClickGUI Improvements|ClickGUI-Improvements]] | [[Search Improvements|Search-Improvements]] | [[X-Ray Improvements|X-Ray-Improvements]] | [[PlayerESP Improvements|PlayerESP-Improvements]] | [[TriggerBot Improvements|TriggerBot-Improvements]] | [[Nuker Improvements|Nuker-Improvements]] | [[AutoSteal Improvements|AutoSteal-Improvements]] | [[BaseFinder Improvements|BaseFinder-Improvements]] | [[MobESP Improvements|MobESP-Improvements]] | [[Portal ESP Improvement|Portal-ESP-Improvement]] | [[Flight Improvement|Flight-Improvement]] | [[Larger Scan Radius|Larger-Scan-Radius]] | [[Above Ground/ESP Y Limit (New ESP Option)|Above-GroundESP-Y-Limit-New-ESP-Option]] | [[Sticky Area (New ESP Option)|Sticky-Area-New-ESP-Option]] | [[TooManyHax Improved|TooManyHax-Improved]] | [[Panic Improved|Panic-Improved]] | [[Scaffold Walk Improved|Scaffold-Walk-Improved]] | [[AutoLibrarian Improved|AutoLibrarian-Improved]] | [[NoSlowDown Improved|NoSlowDown-Improved]] | [[TrueSight Improved|TrueSight-Improved]] | [[AutoSign Improved|AutoSign-Improved]] | [[AimAssist Improved|AimAssist-Improved]] | [[HealthTags Improved|HealthTags-Improved]] | [[HandNoClip Improved|HandNoClip-Improved]] | [[Keybind Manager Improved|Keybind-Manager-Improved]] | [[Alt Manager Improved|Alt-Manager-Improved]] | [[FreeCam Improved|FreeCam-Improved]] | [[AutoBuild Improved|AutoBuild-Improved]] | [[SpeedHack Improved|SpeedHack-Improved]] | [[MaceDMG Improved|MaceDMG-Improved]] | [[Jesus Improved|Jesus-Improved]] | [[Slider Override|Slider-Override]] | [[Wurst Options|Wurst-Options]] | [[Wurst Options Menu Mixin|Wurst-Options-Menu-Mixin]] | [[Connection Log Overlay|Connection-Log-Overlay]] | [[Unsafe Chat Toast|Unsafe-Chat-Toast]] | [[NoChatReports|NoChatReports]] | [[Removed Wurst Logo|Removed-Wurst-Logo]] | [[Replace Taco with Neco|Replace-Taco-with-Neco]] | [[Stability|Stability]] | [[Shader-Safe Mode|Shader-Safe-Mode]] | [[Performance Improvements|Performance-Improvements]] | [[Global ESP Render Modes|Global-ESP-Render-Modes]] | [[Global Toggle|Global-Toggle]] | [[Easier/Quicker ESP Commands|EasierQuicker-ESP-Commands]] | [[Server Finder Improved|ServerFinder]] | [[Multiplayer Screen Improved|MultiplayerScreen-Improved]] | [[Friends|Friends]]
+Additional follow-up notes: [[StaffMonitor|StaffMonitor]] | [[Modern ClickGUI|Modern-ClickGUI]]

@@ -1,5 +1,33 @@
 ## What's new in this fork? 
 
+Browse the feature directory by the source-defined categories: [[Features|Features]]. The sections below preserve the historical CevAPI additions and their chronological detail.
+
+### New interfaces
+- [[Modern ClickGUI|Modern-ClickGUI]]
+- [[New GUI (AltGUI)|New-GUI-AltGUI]]
+- [[New GUI (XPGUI)|XPGUI]]
+- [[Custom Builds|Custom-Builds]]
+
+### New features by category
+- [[Blocks|Features-Blocks]]: [[DuraSwap|DuraSwap]] and [[StairMaker|StairMaker]]
+- [[Movement|Features-Movement]]: [[AntiGeyser|AntiGeyser]] and [[ElytraBounce and ElytraPitch|ElytraBounce-and-ElytraPitch]]
+- [[Render|Features-Render]]: [[SpawnerESP|SpawnerESP]] and [[SoundMute|SoundMute]]
+- [[Intel|Features-Intel]]: [[TextureRotator|TextureRotator]] and [[ServerIntel|ServerIntel]]
+- [[Items|Features-Items]]: [[LootSorter|LootSorter]]
+- [[Creative/Op|Features-Creative-Op]]: [[NBTEditor|NBTEditor]] and the [[Creative-Op entry list|Creative-OP-and-NBTEditor]]
+- [[Interface|Interface]]: [[AltBot|AltBot]]
+
+## Historical feature detail
+
+### Modern ClickGUI
+- Added a modern ClickGUI style with compact category tabs, refreshed feature rows and dedicated settings windows.
+- Includes a global search view with standalone search results, category-aware filtering and scrollable results.
+- Feature rows show enabled, highlighted and favourite states without combining them into one control.
+- Settings open in modern windows with clearer sections, scrolling and title-bar controls, while the classic layout remains available.
+- Modern and classic layouts are saved separately, so switching styles does not overwrite the other layout.
+
+![ModernClickGUI](https://i.imgur.com/a4oNVlf.png)
+
 ### New GUI (AltGUI)
 - Added a new alternative GUI which you can initially access from the navigator menu and bind to a key (Default Left ALT)
 - Totally separate from ClickGUI and Navigator
@@ -838,6 +866,10 @@ Purpose: helps you avoid and debug anticheat flags by cleaning risky movement pa
 
 ![Scan](https://i.imgur.com/Zwf22jU.png)
 
+### ServerIntel
+- Opens the complete UI-Utils-style server intelligence dashboard.
+- Combines command autocomplete probes with UI-Utils plugin intelligence and saves per-server scan output.
+
 ### Performance Overlay (Per-Hack Profiler)
 - Added a new PerformanceOverlay feature to help find lag sources across enabled hacks.
 - It shows per-hack timing in HUD with 1s window stats and sorting modes (total / peak), including:
@@ -1261,8 +1293,53 @@ Notes:
 - Added Microsoft cookie-based login using Netscape cookie exports, verification, and refresh-token extraction.
 - Added token credential validation, credential-type and last-validation tracking, token export improvements, and optional proxy use during token checks.
 
+### DuraSwap
+- Saves tool durability by swapping to a sacrificial item as blocks break.
+- Works with FastBreak and packet-spam nukers, with safety margins, durability limits, drop preservation, and free-slot preferences.
+
+### LootSorter
+- Sorts loot from selected source containers into configured destinations.
+- Supports source scanning, destination rules, item filters, custom filter presets, saved layouts, per-server profiles, selection rendering, labels, and frame-based autosorting.
+- Includes bulk selection, completion summaries, chat notifications, timeout controls, and safeguards for manual inventory input.
+
+### TextureRotator
+- Changes block texture variants using a stable global seed, making a resource-pack-like change without replacing the pack.
+- Supports no-rotation, random, and custom-seed modes and refreshes affected chunk sections when settings change.
+
+### AltBot
+- Adds protocol-bot sessions for saved Microsoft accounts and offline names.
+- Supports connecting, disconnecting, listing sessions, sending chat or commands, and switching the active account through commands.
+
+### AntiGeyser
+- Prevents the upward relative teleport caused by potent sulfur geysers in Minecraft 26.2.
+- Can also hide geyser particles.
+
+### SpawnerESP
+- Highlights mob spawners within a configurable distance using boxes, lines, or both.
+- Shows the spawner mob name with adjustable color, scale, and tracer settings.
+
+### StairMaker
+- Automatically places stairs in front of the player to build a continuous staircase.
+- Optional smooth climbing and automatic FastPlace support keep the ascent moving.
+
+### ElytraBounce and ElytraPitch
+- ElytraBounce automates repeated jump-and-glide bounces with configurable pitch, timing, sprinting, auto-run, speed caps, chunk checks, and correction handling.
+- ElytraPitch locks yaw and adjusts flight pitch, with optional third-person view and constant-pitch flight.
+
+### Custom Builds
+- The custom-build GUI can select included hacks, commands, features, Wurst Options settings, icons, shaders, and defaults.
+- Empty categories are hidden in custom ClickGUI and AltGUI builds while shared mixin infrastructure remains available.
+
+### Creative/OP hacks and NBTEditor
+- Added a Creative/OP category for server-side and creative-only tools.
+- NBTEditor reads, formats, validates, edits, creates, applies, and saves item SNBT presets, with bundled presets for common OP items.
+- The category also includes [[Airstrike+|Creative-Airstrike-Plus]], [[ArmorStandImages|Creative-ArmorStandImages]], [[AutoCommand|Creative-AutoCommand]], [[AutoDisplays|Creative-AutoDisplays]], [[AutoNames|Creative-AutoNames]], [[AutoScoreboard|Creative-AutoScoreboard]], [[AutoTexts|Creative-AutoTexts]], [[AutoTitles|Creative-AutoTitles]], [[Boom+|Creative-Boom-Plus]], [[ExplosionAura|Creative-ExplosionAura]], [[ForceOPBook|Creative-ForceOPBook]], [[ForceOPSign|Creative-ForceOPSign]], [[ForceTP|Creative-ForceTP]], [[HandOfGod|Creative-HandOfGod]], [[MultiverseAnnihilator|Creative-MultiverseAnnihilator]], [[OPplayerTPmodule|Creative-OPplayerTPmodule]], [[OPServerKillModule|Creative-OPServerKillModule]], [[UUIDBan|Creative-UUIDBan]], and [[Voider+|Creative-Voider-Plus]].
+
+### SoundMute
+- Mutes selected Minecraft sound events through an editable sound list without muting all game audio.
+
 
 ---
 
-Parent: [[Wurst Client v7.54 (MC26.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]  
-Children: [[New GUI (AltGUI)|New-GUI-AltGUI]] | [[New GUI (XPGUI)|XPGUI]] | [[MobSearch|MobSearch]] | [[BedESP|BedESP]] | [[SignESP|SignESP]] | [[WorkstationESP|WorkstationESP]] | [[RedstoneESP|RedstoneESP]] | [[TridentESP|TridentESP]] | [[LavaWaterESP|LavaWaterESP]] | [[Waypoints|Waypoints]] | [[Chest Search|Chest-Search]] | [[Breadcrumbs|Breadcrumbs]] | [[LogoutSpots|LogoutSpots]] | [[AutoDisenchant|AutoDisenchant]] | [[SignFramePassThrough|SignFramePassThrough]] | [[Location on Disconnect|Location-on-Disconnect]] | [[Antisocial|Antisocial]] | [[Anti-Fingerprint|Anti-Fingerprint]] | [[Cheat Detect|Cheat-Detect]] | [[SurfaceXRay|SurfaceXRay]] | [[AntiDrop|AntiDrop]] | [[EnchantmentHandler|EnchantmentHandler]] | [[SafeTP|SafeTP]] | [[AutoMace|AutoMace]] | [[WindChargeKey|WindChargeKey]] | [[XCarryHack|XCarryHack]] | [[BeaconExploit|BeaconExploit]] | [[TrialSpawnerESP|TrialSpawnerESP]] | [[QuickShulker|QuickShulker]] | [[AutoTrader|AutoTrader]] | [[AntiBlast|AntiBlast]] | [[ItemHandler|ItemHandler]] | [[TargetPlace|TargetPlace]] | [[OfflineSettings|OfflineSettings]] | [[CoordLogger|CoordLogger]] | [[SeedMapperHelper|SeedMapperHelper]] | [[LootSearch|LootSearch]] | [[SpearAssist|SpearAssist]] | [[Custom Command Prefixes|Custom-Command-Prefixes]] | [[Outreach|Outreach]] | [[PearlESP|PearlESP]] | [[Preset Manager|Preset-Manager]] | [[Anticheat Detector|Anticheat-Detector]] | [[Livestream Detector|Livestream-Detector]] | [[Packet Delay|Packet-Delay]] | [[Packet Rate (Limiter)|Packet-Rate-Limiter]] | [[AirWalk|AirWalk]] | [[AntiVoid|AntiVoid]] | [[ElytraFlight|ElytraFlight]] | [[WardenESP|WardenESP]] | [[MeasurementESP|MeasurementESP]] | [[ChorusFruit|ChorusFruit]] | [[UI-Utils|UI-Utils]] | [[Towny|Towny]] | [[InfiniteReach|InfiniteReach]] | [[BedrockEscape|BedrockEscape]] | [[SusNoMore|SusNoMore]] | [[SpawnRadius|SpawnRadius]] | [[Durability HUD|Durability-HUD]] | [[DamageDetect|DamageDetect]] | [[Teleport|Teleport]] | [[LootRunner|LootRunner]] | [[KickForensics|KickForensics]] | [[PacketFirewall|PacketFirewall]] | [[HideWurst|HideWurst]] | [[AutoFly|AutoFly]] | [[BundleDupe|BundleDupe]] | [[BookBot|BookBot]] | [[SilkOnly|SilkOnly]] | [[MobHealth|MobHealth]] | [[GameStats|GameStats]] | [[AdvancedPacketTool|AdvancedPacketTool]] | [[NewerNewChunks|NewerNewChunks]] | [[ClientChatOverlay|ClientChatOverlay]] | [[AutoChat|AutoChat]] | [[Mention|Mention]] | [[Force Allow Chats|Force-Allow-Chats]] | [[MusicAura|MusicAura]] | [[ElytraInfo|ElytraInfo]] | [[NoPlayerChat|NoPlayerChat]] | [[CommandScanner|CommandScanner]] | [[Performance Overlay (Per-Hack Profiler)|Performance-Overlay-Per-Hack-Profiler]] | [[PearlIntercept|PearlIntercept]] | [[PlayerSonar|PlayerSonar]] | [[TunnelHoleStairESP|TunnelHoleStairESP]] | [[Mapa (Minimap/ESP Combo)|Mapa-MinimapESP-Combo]] | [[MiningEvidence|MiningEvidence]] | [[SpectatorMonitor|SpectatorMonitor]] | [[BedrockStash|BedrockStash]] | [[Discord Rich Presence|Discord-Rich-Presence]] | [[Friend/Donator Capes|Friend-and-Donator-Capes]] | [[BedBreakAura|BedBreakAura]] | [[ShieldSwing|ShieldSwing]] | [[PlaceNBreak|PlaceNBreak]] | [[BarrierESP|BarrierESP]] | [[RenderAdjust|RenderAdjust]] | [[ViewModel|ViewModel]] | [[WebhookAlerts|WebhookAlerts]] | [[StaffMonitor|StaffMonitor]] | [[OppStats|OppStats]] | [[NecoMode|NecoMode]] | [[RoofESP|RoofESP]] | [[HideModMenu|HideModMenu]] | [[AntiProjectile|AntiProjectile]] | [[Backtrack|Backtrack]] | [[FakeLag|FakeLag]] | [[EntityControl|EntityControl]] | [[MobOwners|MobOwners]] | [[NbtSizeCounter|NbtSizeCounter]] | [[PotESP|PotESP]] | [[StasisDetector|StasisDetector]] | [[InstantCommand|InstantCommand]] | [[JoinDrop|JoinDrop]] | [[SuperInstaMine|SuperInstaMine]] | [[AttributeSwap|AttributeSwap]] | [[FunCreepers|FunCreepers]] | [[NbtFilter|NbtFilter]] | [[NoGoZone|NoGoZone]] | [[SkyBuildESP|SkyBuildESP]] | [[SourceFill|SourceFill]] | [[ProjectileOwner|ProjectileOwner]] | [[Owner Resolver and PearlESP Improvements|Owner-Resolver-and-PearlESP-Improvements]] | [[RemoteEnderChest|RemoteEnderChest]] | [[PearlDrop|PearlDrop]] | [[EntityCount|EntityCount]] | [[UseItemSpam|UseItemSpam]] | [[DamageESP|DamageESP]] | [[Untouchable|Untouchable]] | [[Shader Backgrounds|Shader-Backgrounds]] | [[InventorySorter|InventorySorter]] | [[SimulationSonar|SimulationSonar]] | [[AutoClicker|AutoClicker]] | [[AutoLoot|AutoLoot]] | [[ShearAura|ShearAura]] | [[AntiBreak|AntiBreak]] | [[Proxy Support and Microsoft Login|Proxy-Support-and-Microsoft-Login]]
+Parent: [[Wurst Client v7.55.1 (MC26.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]
+Children added after the previous wiki update: [[Modern ClickGUI|Modern-ClickGUI]] | [[DuraSwap|DuraSwap]] | [[LootSorter|LootSorter]] | [[TextureRotator|TextureRotator]] | [[AltBot|AltBot]] | [[AntiGeyser|AntiGeyser]] | [[SpawnerESP|SpawnerESP]] | [[StairMaker|StairMaker]] | [[ElytraBounce and ElytraPitch|ElytraBounce-and-ElytraPitch]] | [[Custom Builds|Custom-Builds]] | [[Creative/OP hacks and NBTEditor|Creative-OP-and-NBTEditor]] | [[SoundMute|SoundMute]] | [[ServerIntel|ServerIntel]]

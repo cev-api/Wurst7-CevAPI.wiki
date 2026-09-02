@@ -30,4 +30,4 @@ I did not, and could not, copy any code directly since most implementations are 
 
 ---
 
-Parent: [[Wurst Client v7.54 (MC26.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]
+Parent: [[Wurst Client v7.55.1 (MC26.2) - Modified by CevAPI|Wurst-Client-v7531-MC2611-Modified-by-CevAPI]]
